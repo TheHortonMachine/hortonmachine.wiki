@@ -24,6 +24,7 @@ For more information about the scientific background see for example:
 * BOCCHIOLA, D., RULLI, M. C. & ROSSO, R. 2006. Transport of large woody debris in the presence of obstacles. Geomorphology, 76, 166-178.
 
 **Mentors**
+
 Andrea Antonello
 
 Zoo-Project powered JGrasstools
@@ -39,5 +40,6 @@ The JGrasstools project works mainly from the Spatial Toolbox of uDig. Its modul
 The proposal is to integrate the JGrasstools libraries to be able to work inside the `Zoo-project <http://zoo-project.org/>`_ to serve its modules under the WPS standard.
 
 **Mentors**
+
 Andrea Antonello
 
