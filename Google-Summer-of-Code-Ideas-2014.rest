@@ -1,7 +1,7 @@
 .. contents::
 
 
-Flooding
+Estimation of inundation areas
 ----------------------------------------------
 
 **Projects involved**
@@ -10,7 +10,18 @@ Flooding
 
 **Proposal**
 
-Development of a module 
+Development of a simple module based on the JGrasstools libraries to be used in uDig's Spatial Toolbox.
+The module will estimate the maximum fluvial corridor that can be eroded during extreme flood events. 
+
+This will be the starting point for the evaluation of the solid transportation during flooding events, in particular related to wood and sediments. 
+
+The next steps then will be the evaluation of the availability of solids and wood for each section and the propagation downstream the network.
+
+For more information about the scientific background see for example:
+
+* RIGON, E., COMITI, F. & LENZI, M. A. 2012. Large wood storage in streams of the Eastern Italian Alps and the relevance of hillslope processes. Water Resources Research, 48.
+* MAZZORANA, B., HÜBL, J., ZISCHG, A. & LARGIADER, A. 2011. Modelling woody material transport and deposition in alpine rivers. Natural Hazards, 56, 425-449.
+* BOCCHIOLA, D., RULLI, M. C. & ROSSO, R. 2006. Transport of large woody debris in the presence of obstacles. Geomorphology, 76, 166-178.
 
 
 Zoo-Project powered JGrasstools
