@@ -1,1 +1,1 @@
-Welcome to the jgrasstools wiki!
+Get started here: http://moovida.github.io/jgrasstools/
