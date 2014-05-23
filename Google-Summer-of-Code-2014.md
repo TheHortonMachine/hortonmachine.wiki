@@ -2,5 +2,6 @@
 I dedicated this first week of the Google Summer to:
 1. set up all the necessary tools to star coding (next week)
 2. analyse the available modules and the requirements of the new module.
+1. 
 
 
