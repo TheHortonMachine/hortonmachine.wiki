@@ -1,3 +1,35 @@
+# Weekly report 2014/05/30
+
+This week I worked on data preprocessing:
+
+* bankfull layer
+* network layer
+
+## Bankfull layer
+
+Bankfull discharge is estimated as a flood with high recurrence frequency (2-years flood or the flood that has a 50% probability of occurring in a given year)
+Bankfull width represents the river width at the bankfull discharge and it is estimated using hydrological and hydraulics model or using remote sensing data.
+The input of the module to estimate the inundation area is a layer containing the bankfull polygons for the channels. 
+This input can derive from different sources and also it can be manually drawn, for further analysis it is important that geometries are validated and clean. The first module I developed is used to clean geometries and in particular to merge adjacent bankfull polygons in a single geometry (LW01_ChannelPolygonMerger)
+
+
+## Network layer
+
+Stream network position is the core of the model, usually it is derived using hydrogeomorphological tools based on DTM, flow direction and total contributing areas and it is a raster layer with information of channel/no channel inside.
+
+1. JGrassTools library contains a module which can be used to convert raster network into a vector network with links orientated from upstream (startpoint) to downstream (endpoint) and some attributes, in particular the hierarchical classification of each link of the network. This module is called NetworkAttributesBuilder. The second module I developed is a simple call the the already existing module to create the vector of the network. In this call I set up as constant some fields of the original module that are not used in the following workflow (LW02_NetworkAttributesBuilder)
+
+2. the evaluation of the width of the bankfull and the output inundated areas will be done for each section of the network. Therefore, it is important to extract each point along the network with the original attributes of the line stream and an additional attribute referring to the position of the point in the link (progressive distance of each point from the starting node) (LW03_NetworkHierarchyToPointsSplitter).
+
+
+## Work-plan for next week
+
+I will use the processed input layers (bankfull polygons and channel points) to extract the bankfull width in each section of the stream network.
+
+
+
+
+
 # Weekly report 2014/05/23
 
 I dedicated this first week of the Google Summer to:
@@ -15,6 +47,5 @@ I dedicated this first week of the Google Summer to:
 
 ## Analyzing of modules and requirements
 I analyzed the available modules, in particular those related to the extraction of the network attributes, with the requirements of the module I have to develop, and identified the needed additional attributes.
-
 
 
