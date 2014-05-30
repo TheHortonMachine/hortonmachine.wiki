@@ -8,18 +8,18 @@ This week I worked on data preprocessing:
 ## Bankfull layer
 
 Bankfull discharge is estimated as a flood with high recurrence frequency (2-years flood or the flood that has a 50% probability of occurring in a given year)
-Bankfull width represents the river width at the bankfull discharge and it is estimated using hydrological and hydraulics model or using remote sensing data.
-The input of the module to estimate the inundation area is a layer containing the bankfull polygons for the channels. 
-This input can derive from different sources and also it can be manually drawn, for further analysis it is important that geometries are validated and clean. The first module I developed is used to clean geometries and in particular to merge adjacent bankfull polygons in a single geometry (LW01_ChannelPolygonMerger)
+Bankfull width represents the river width at the bankfull discharge and usually it is estimated using remote sensing data (orthofoto or satellite images).
+One of the input of the module to estimate the inundation areas is a layer containing the bankfull polygons for the channels. 
+This input can derive from different sources or also it can be manually drawn. For further analysis it is important that geometries are validated and clean. The first module I developed is used to clean geometries and in particular to merge adjacent bankfull polygons into a single geometry (LW01_ChannelPolygonMerger)
 
 
 ## Network layer
 
-Stream network position is the core of the model, usually it is derived using hydrogeomorphological tools based on DTM, flow direction and total contributing areas and it is a raster layer with information of channel/no channel inside.
+Stream network position is the core of the model, usually it is derived using hydrogeomorphological tools based on DTM, flow direction and total contributing areas and it is a raster layer with information of channel/no channel.
 
-1. JGrassTools library contains a module which can be used to convert raster network into a vector network with links orientated from upstream (startpoint) to downstream (endpoint) and some attributes, in particular the hierarchical classification of each link of the network. This module is called NetworkAttributesBuilder. The second module I developed is a simple call the the already existing module to create the vector of the network. In this call I set up as constant some fields of the original module that are not used in the following workflow (LW02_NetworkAttributesBuilder)
+1. JGrassTools library already contains a module which can be used to convert raster network into a vector network with links orientated from upstream (startpoint) to downstream (endpoint) and some attributes, in particular the hierarchical classification of each link of the network. This module is called NetworkAttributesBuilder. The second module I developed is a simple call to the already existing module to create the vector of the network. In this call I set up as constant some fields of the original module that are not used in the following workflow (LW02_NetworkAttributesBuilder)
 
-2. the evaluation of the width of the bankfull and the output inundated areas will be done for each section of the network. Therefore, it is important to extract each point along the network with the original attributes of the line stream and an additional attribute referring to the position of the point in the link (progressive distance of each point from the starting node) (LW03_NetworkHierarchyToPointsSplitter).
+2. the evaluation of the width of the bankfull and the output inundated areas will be done for each section of the network. Therefore, the third module I developed is a module to extract each point along the network with the original attributes of the line stream and an additional attribute referring to the position of the point in the link (progressive distance of each point from the starting node) (LW03_NetworkHierarchyToPointsSplitter).
 
 
 ## Work-plan for next week
