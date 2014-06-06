@@ -1,3 +1,21 @@
+# Weekly report 2014/06/06
+
+The module developed during this week is the module to extract the bankfull width for each section of the stream network. Bankfull width is extracted from the bankfull polygon layer.
+The extracted network and the bankfull polygons usually become from different sources:
+
+* bankfull layer is derived from orthofoto, satellite data or hydraulics models
+* network layer is usually extracted from DTM using geomorphological functions based on elevation and flow directions.
+
+The different origin of the input data can be a source of problems. There are different situations to handle:
+
+* the extracted network is (almost) in the center of the bankfull polygon
+* the extracted network is only tangential to the bankfull polygon
+* the extracted network do not intersect the bankfull polygon.
+
+I developed specific code to handle all these situations in a way that it is possible to assign the bankfull width to channel sections even if there isn't any intersection between the two. The bankfull width is assigned 
+
+
+
 # Weekly report 2014/05/30
 
 This week I worked on data preprocessing:
