@@ -23,6 +23,10 @@ The outputs of the module are:
 
 There is an additional attribute to the main output network point layer which defines the origin of the bankfull width. At present, it is fixed to a value of 0. This value will be updated in the next module to consider if in the section there are human structures that force the bakfull width to a defined width (bridges or check dams).
 
+## Work-plan for next week
+
+I will add the possibility to force the bankfull width to a defined width given for human structures along the network (bridges and check dams), the attribute of the network points will be updated to consider the different origin of the channel width.
+
 
 # Weekly report 2014/05/30
 
