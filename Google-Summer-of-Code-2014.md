@@ -12,8 +12,16 @@ The different origin of the input data can be a source of problems. There are di
 * the extracted network is only tangential to the bankfull polygon
 * the extracted network do not intersect the bankfull polygon.
 
-I developed specific code to handle all these situations in a way that it is possible to assign the bankfull width to channel sections even if there isn't any intersection between the two. The bankfull width is assigned 
+I developed specific code to handle all these situations in a way that it is possible to assign the bankfull width to a channel section even if there isn't any intersection between the two. The bankfull width is assigned considering the relative position between the channel point and the bankfull polygon as the width of the bankfull in the nearest point of the channel point.
+If the channel and the bankfull polygon are too far (maxdist) or if there are others problems to draw the correspondent section, the point is labelled as problematic and added to the output problem point layer.
 
+The outputs of the module are:
+
+* the network point layer with the attribute of the bankfull width
+* the sections in the bankfull polygon from which the width is calculated for each point
+* the problematic point layer with the points where the program was not able to define a bankfull section.
+
+There is an additional attribute to the main output network point layer which defines the origin of the bankfull width. At present it is fixed to a value of 0. This value will be updated in the next module to consider if there are human structures that force the bakfull width to a defined width (bridges or check dams).
 
 
 # Weekly report 2014/05/30
