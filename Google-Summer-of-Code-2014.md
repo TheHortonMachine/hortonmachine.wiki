@@ -1,3 +1,19 @@
+# Weekly report 2014/06/13
+
+During this week I focused my activities on the definition of the scientific background for LW recruitment and propagation modules. This modules will be developed during the last weeks but before I have to study the theory and define the workflow, since my supervisor at the university will be in vacation during that period.
+
+The module developed during this week is the module to force the channel width in the sections where there are bridges and check dams. These human structures will modify the natural evolution of channel width and will be (in the propagation phase) the most probable critical sections.
+Dams and bridges are georeferenced with GPS or other technique and they can be not perfectly on the network extracted from the DTM. The structure is linked to the nearest section on the network within a predefined maximum distance.
+
+The evaluation of the new channel width is done differently for dams and bridges:
+
+* check dams: a fixed constant width is used
+* bridges: the attribute of the bridges layer with the length is used.
+
+If the bridges do not have the information of their length they will not be considered, but they are added to an output layer with all the problematic bridges. In this way they are easily recognized and in some cases the length of the bridge could be updated by the user before running the simulation again.
+
+
+
 # Weekly report 2014/06/06
 
 The module developed during this week is the module to extract the bankfull width for each section of the stream network. Bankfull width is extracted from the bankfull polygon layer.
