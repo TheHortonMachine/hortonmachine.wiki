@@ -20,7 +20,8 @@ The outputs of the module are:
 
 ## Work-plan for next week
 
-I will go on on the study of the theory for large wood recruitment and propagation downstream and start to develop the module for the evaluation of the average slope in each section. There are also some minor fixes to do on the module developed this week.
+I will go on on the study of the theory for large wood recruitment and propagation downstream and start to develop the module for the evaluation of the average slope in each section. 
+There are also some minor fixes to do on the module developed this week.
 
 
 
