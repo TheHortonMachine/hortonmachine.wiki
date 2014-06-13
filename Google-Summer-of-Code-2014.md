@@ -2,15 +2,25 @@
 
 During this week I focused my activities on the definition of the scientific background for LW recruitment and propagation modules. This modules will be developed during the last weeks but before I have to study the theory and define the workflow, since my supervisor at the university will be in vacation during that period.
 
-The module developed during this week is the module to force the channel width in the sections where there are bridges and check dams. These human structures will modify the natural evolution of channel width and will be (in the propagation phase) the most probable critical sections.
+The new module developed during this week is the module to force the channel width in the sections where there are bridges and check dams. These human structures will modify the natural evolution of channel width and will be (in the propagation phase) the most probable critical sections.
 Dams and bridges are georeferenced with GPS or other technique and they can be not perfectly on the network extracted from the DTM. The structure is linked to the nearest section on the network within a predefined maximum distance.
 
 The evaluation of the new channel width is done differently for dams and bridges:
 
-* check dams: a fixed constant width is used
-* bridges: the attribute of the bridges layer with the length is used.
+* check dams: a fixed, constant width is used
+* bridges: the attribute of the bridges layer containing the length is used.
 
 If the bridges do not have the information of their length they will not be considered, but they are added to an output layer with all the problematic bridges. In this way they are easily recognized and in some cases the length of the bridge could be updated by the user before running the simulation again.
+
+The outputs of the module are:
+
+* the network points layer with the attribute of the bankfull width and the width of bridges and check dams
+* the layer of bridges without the length attribute.
+
+
+## Work-plan for next week
+
+I will go on on the study of the theory for large wood recruitment and propagation downstream and start to develop the module for the evaluation of the average slope in each section. There are also some minor fixes to do on the module developed this week.
 
 
 
@@ -93,5 +103,4 @@ I dedicated this first week of the Google Summer to:
 
 ## Analyzing of modules and requirements
 I analyzed the available modules, in particular those related to the extraction of the network attributes, with the requirements of the module I have to develop, and identified the needed additional attributes.
-
 
