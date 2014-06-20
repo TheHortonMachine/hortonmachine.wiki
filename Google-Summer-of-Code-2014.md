@@ -7,13 +7,17 @@ During this week I:
 * tested the modules developed until now with a new testcase and found some bugs to fix
 * started to develop the module for the evaluation of the average slope in each section.
 
-The module developed this week evaluates the local channel slope in each point of the channel network. This is the starting point for the procedure to evaluate the average channel slope in each section considering also the surrounding cells (upstream and downstream). The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
+The module developed this week evaluates the local channel slope in each point of the channel network. This is the starting point for the procedure to evaluate the average channel slope in each section considering also the surrounding cells (upstream and downstream). 
+
+The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
 
 ## What blocked me:
 
 I had to participate to a conference in Warsaw so I didn't have enough time to go on with the development.
 
 ## Work-plan for next week
+I will go on on the study of the theory for large wood recruitment and propagation downstream and start to develop the module for the evaluation of the average slope and inundation width in each section.
+
 
 
 # Weekly report 2014/06/13
