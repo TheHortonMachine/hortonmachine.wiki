@@ -1,3 +1,21 @@
+# Weekly report 2014/06/20
+
+During this week I:
+
+* continued with the study of the theory for large wood recruitment and propagation downstream 
+* fixed the bugs in the module for the evaluation of the channel width developed last week
+* tested the modules developed until now with a new testcase and found some bugs to fix
+* started to develop the module for the evaluation of the average slope in each section.
+
+The module developed this week evaluates the local channel slope in each point of the channel network. This is the starting point for the procedure to evaluate the average channel slope in each section considering also the surrounding cells (upstream and downstream). The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
+
+## What blocked me:
+
+I had to participate to a conference in Warsaw so I didn't have enough time to go on with the development.
+
+## Work-plan for next week
+
+
 # Weekly report 2014/06/13
 
 During this week I focused my activities on the definition of the scientific background for LW recruitment and propagation modules. This modules will be developed during the last weeks but before I have to study the theory and define the workflow, since my supervisor at the university will be in vacation during that period.
@@ -105,4 +123,3 @@ I dedicated this first week of the Google Summer to:
 
 ## Analyzing of modules and requirements
 I analyzed the available modules, in particular those related to the extraction of the network attributes, with the requirements of the module I have to develop, and identified the needed additional attributes.
-
