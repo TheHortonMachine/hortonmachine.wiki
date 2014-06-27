@@ -1,3 +1,27 @@
+# Weekly report 2014/06/27
+
+This week I started the development of the tool for the evaluation of inundation areas using a power law based on bankfull width and channel slope. The parameters of the power law should be derived from field observations and so they have to be input parameters.
+
+The model developed is LW07_NetworkBufferWidthCalculator and it calculates the possible inundated areas considering also the superficial geological formations (only alluvial areas). 
+
+The inputs of the model are:
+
+* shapefile of the network points
+* shapefile of the bankfull sections
+* shapefile of the superficial geological formations: the shapefile should contain the polygons in the areas of interest where there is no rock and erosion phenomena can occur.
+
+The outputs of the model are:
+
+* shapefile of the network points with two additional parameters, average channel slope and possible inundation width
+* shapefile of the inundation sections: line segments with the maximum extension of the water calculated using the power law
+* **shapefile of the inundated areas: polygons of the inundated areas along the channel network -> NOT YET IMPLEMENTED!!**
+
+Some notes about the implementation of the model:
+
+* the inundation areas should not be extended where the geological superficial formations is rock because in those parts there isn't the possibility to erode the soil and so there will be no contribution of wood
+* the increased channel width has to be calculated on the original channel section: the bankfull sections have to be extended on both sides to reach the new channel width.  
+
+
 # Weekly report 2014/06/20
 
 During this week I:
