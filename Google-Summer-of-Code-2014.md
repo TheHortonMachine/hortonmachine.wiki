@@ -29,8 +29,8 @@ Some notes about the implementation of the model:
 The results of the first implementation of the module on the testarea are the following:
 
 1. the network points with the attribute of inundation width
-.. figure:: wiki/images/11_pointnet_inund_width.png
-   :align: center
+
+![test text](wiki/gsoqc2014imgs/01_bankfull_polygon.png)
 
 2. the channel sections with the length of inundation width (as the attribute of the network point) calculated considering the superficial geology
 
