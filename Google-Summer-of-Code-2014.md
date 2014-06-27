@@ -64,6 +64,9 @@ The module developed this week evaluates the local channel slope in each point o
 
 ![example of evaluation of local slope for network points](gsoqc2014imgs/06_channel_points_bankfull_slope.png)
 
+As you can see the local slope is coherent with what reported in the orthophoto because high values of slope (red 
+dots) are localized where there are dams along the stream network.
+
 The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
 
 ## What blocked me:
