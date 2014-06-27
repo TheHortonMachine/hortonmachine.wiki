@@ -45,6 +45,10 @@ The results of the first implementation of the module on the testarea are the fo
 
 ![example of managing fixed width sections: bridges and dams](gsoqc2014imgs/14_sections_inund_bridge.png)
 
+I also added some pictures with the results of the analysis to the previous state of the art of the project.
+
+## Work-plan for next week
+I will go on with the implementation of this module for the missing parts and then finish the design of the development of the next steps: large wood recruitment and propagation downstream.
 
 
 # Weekly report 2014/06/20
@@ -57,6 +61,8 @@ During this week I:
 * started to develop the module for the evaluation of the average slope in each section.
 
 The module developed this week evaluates the local channel slope in each point of the channel network. This is the starting point for the procedure to evaluate the average channel slope in each section considering also the surrounding cells (upstream and downstream). 
+
+![example of evaluation of local slope for network points](gsoqc2014imgs/06_channel_points_bankfull_slope.png)
 
 The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
 
@@ -79,13 +85,24 @@ Dams and bridges are georeferenced with GPS or other technique and they can be n
 The evaluation of the new channel width is done differently for dams and bridges:
 
 * check dams: a fixed, constant width is used
+
+![example of attributes table of check dams layer](gsoqc2014imgs/03_dams.png)
+
 * bridges: the attribute of the bridges layer containing the length is used.
+
+![example of attributes table of bridges layer](gsoqc2014imgs/03_bridges.png)
+
 
 If the bridges do not have the information of their length they will not be considered, but they are added to an output layer with all the problematic bridges. In this way they are easily recognized and in some cases the length of the bridge could be updated by the user before running the simulation again.
 
 The outputs of the module are:
 
 * the network points layer with the attribute of the bankfull width and the width of bridges and check dams
+
+![example of attributes table of point network for bridges](gsoqc2014imgs/08_channel_section_bridges.png)
+
+![example of attributes table of point network for check dams](gsoqc2014imgs/09_channel_section_dams.png)
+
 * the layer of bridges without the length attribute.
 
 
@@ -100,10 +117,17 @@ There are also some minor fixes to do on the module developed this week.
 # Weekly report 2014/06/06
 
 The module developed during this week is the module to extract the bankfull width for each section of the stream network. Bankfull width is extracted from the bankfull polygon layer.
+
+![example of digitalized bankfull polygon](gsoqc2014imgs/01_bankfull_polygon.png)
+
 The inputs of the model are the extracted network and the bankfull polygons and they usually become from different sources:
 
 * bankfull layer is derived from orthofoto, satellite data or hydraulics models
 * network layer is usually extracted from DTM using geomorphological functions based on elevation and flow directions.
+
+An example of how different are the two information is the following:
+
+![example of bankfull polygon and extracted network](gsoqc2014imgs/02_bankfull_extnet.png)
 
 The different origin of the input data can be a source of problems. There are different situations to handle:
 
@@ -117,7 +141,13 @@ If the channel and the bankfull polygon are too far (maxdist) or if there are ot
 The outputs of the module are:
 
 * the network points layer with the attribute of the bankfull width
+
+![example of extracted bankfull width](gsoqc2014imgs/05_channel_points_bankfull_width.png)
+
 * the sections in the bankfull polygon from which the width is calculated for each point
+
+![example of extracted bankfull width](gsoqc2014imgs/07_channel_section_bankfull.png)
+
 * the problematic points layer with the points where the program was not able to define a bankfull section.
 
 There is an additional attribute to the main output network point layer which defines the origin of the bankfull width. At present, it is fixed to a value of 0. This value will be updated in the next module to consider if in the section there are human structures that force the bakfull width to a defined width (bridges or check dams).
@@ -149,6 +179,7 @@ Stream network position is the core of the model, usually it is derived using hy
 1. JGrassTools library already contains a module which can be used to convert raster network into a vector network with links orientated from upstream (startpoint) to downstream (endpoint) and some attributes, in particular the hierarchical classification of each link of the network. This module is called NetworkAttributesBuilder. The second module I developed is a simple call to the already existing module to create the vector of the network. In this call I set up as constant some fields of the original module that are not used in the following workflow (LW02_NetworkAttributesBuilder)
 
 2. the evaluation of the width of the bankfull and the output inundated areas will be done for each section of the network. Therefore, the third module I developed is a module to extract each point along the network with the original attributes of the line stream and an additional attribute referring to the position of the point in the link (progressive distance of each point from the starting node) (LW03_NetworkHierarchyToPointsSplitter).
+
 
 
 ## Work-plan for next week
