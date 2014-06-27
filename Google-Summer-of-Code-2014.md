@@ -29,15 +29,12 @@ The results of the first implementation of the module on the testarea are the fo
 ![example of classification of channel points with inundation width](gsoqc2014imgs/11_pointnet_inund_width.png)
 
 2. the channel sections with the length of inundation width (same as the attribute of the network point) calculated considering the superficial geology
-
 ![example of extracted inundated channel sections](gsoqc2014imgs/12_sections_inund_width.png)
 
 3. the same channel sections visualized on an orthophoto
-
 ![example of extracted inundated channel sections](gsoqc2014imgs/12_sections_inund_width_ortho.png)
 
 4. a zoom on a section where there is a fixed value of channel width (bridge or check dam) that can not change due to flooding events (possible critical sections).
-
 ![example of managing fixed width sections: bridges and dams](gsoqc2014imgs/14_sections_inund_bridge.png)
 
 I also added some pictures with the results of the analysis to the previous state of the art of the project.
