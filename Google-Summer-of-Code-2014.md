@@ -19,13 +19,9 @@ The outputs of the model are:
 Some notes about the implementation of the model:
 
 * the inundation areas should not be extended where the geological superficial formations is rock because in those parts there isn't the possibility to erode the soil and so there will be no contribution of wood
-
 ** the sections that intersect the rock geology in the baricenter of the bankfull will be left as they are, inundated width is the same as bankfull width
-
 ** the sections that intersect the rock on the new vertexes should be cut to fill only the areas where there are possible erodible geological formations **-> NOT YET IMPLEMENTED!!**
-
 * the increased channel width has to be calculated on the original channel section: the bankfull sections have to be extended on both sides to reach the new channel width.
-
 The results of the first implementation of the module on the testarea are the following:
 
 1. the network points with the attribute of inundation width calculated considering the superficial geology
