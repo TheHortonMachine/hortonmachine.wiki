@@ -28,7 +28,13 @@ Some notes about the implementation of the model:
 
 The results of the first implementation of the module on the testarea are the following:
 
-1. 
+1. the network points with the attribute of inundation width
+
+2. the channel sections with the length of inundation width (as the attribute of the network point) calculated considering the superficial geology
+
+3. the same channel sections visualized on an orthophoto
+
+4. a zoom on a section where there is a fixed value of channel width (bridge or check dam) that can not change due to flooding events (possible critical sections).
 
 
 
