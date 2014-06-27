@@ -29,7 +29,6 @@ The results of the first implementation of the module on the testarea are the fo
 
 ![example of classification of channel points with inundation width](gsoqc2014imgs/11_pointnet_inund_width.png)
 
-
 2. the channel sections with the length of inundation width (same as the attribute of the network point) calculated considering the superficial geology
 
 ![example of extracted inundated channel sections](gsoqc2014imgs/12_sections_inund_width.png)
