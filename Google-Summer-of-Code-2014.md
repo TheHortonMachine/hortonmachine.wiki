@@ -17,7 +17,7 @@ The outputs of the model are:
 
 Unfortunately the extracted polygons of the model are disjointed and irregular (see figure below) so I had to develop a new module to merge the inundated polygons and remove the holes in the new geometries. 
 
-
+![example of output inundated polygons](gsoqc2014imgs/15_output_polygons.png)
 
 This module is called LW08_NetworBufferMergerHolesRemover and the input is:
 
@@ -29,7 +29,7 @@ And in output:
 
 The result of the application of the module for merging and removing holes in the test area is this:
 
-
+![inundated polygons merged and without holes](gsoqc2014imgs/16_merged_polygon.png)
 
 
 
