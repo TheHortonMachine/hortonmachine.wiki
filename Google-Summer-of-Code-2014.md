@@ -1,3 +1,40 @@
+# Weekly report 2014/07/05
+This week I finished the development of the tool for the evaluation of inundation areas started last week. 
+
+The model developed is LW07_NetworkBufferWidthCalculator and it calculates the possible inundated areas considering also the superficial geological formations (only alluvial areas). 
+
+The inputs of the model are:
+
+* shapefile of the network points
+* shapefile of the bankfull sections
+* shapefile of the superficial geological formations: the shapefile should contain the polygons in the areas of interest where there is no rock and erosion phenomena can occur.
+
+The outputs of the model are:
+
+* shapefile of the network points with two additional parameters, average channel slope and possible inundation width
+* shapefile of the inundation sections: line segments with the maximum extension of the water calculated using the power law
+* shapefile of the inundated areas: polygons of the inundated areas along the channel network.
+
+Unfortunately the extracted polygons of the model are disjointed and irregular (see figure below) so I had to develop a new module to merge the inundated polygons and remove the holes in the new geometries. 
+
+![example of output inundated polygons](gsoqc2014imgs/15_output_polygons.png)
+
+This module is called LW08_NetworBufferMergerHolesRemover and the input is:
+
+* shapefile of the inundated areas output of the module LW07_NetworkBufferWidthCalculator
+
+And in output:
+
+* shapefile of the inundated areas merged and without holes.
+
+The result of the application of the module for merging and removing holes in the test area is this:
+
+![inundated polygons merged and without holes](gsoqc2014imgs/16_merged_polygon.png)
+
+## Work-plan for next week
+
+I will start with the development of the next steps: large wood recruitment and propagation downstream.
+
 # Weekly report 2014/06/27
 
 This week I started the development of the tool for the evaluation of inundation areas using a power law based on bankfull width and channel slope. The parameters of the power law should be derived from field observations and so they have to be input parameters.
@@ -19,25 +56,28 @@ The outputs of the model are:
 Some notes about the implementation of the model:
 
 * the inundation areas should not be extended where the geological superficial formations is rock because in those parts there isn't the possibility to erode the soil and so there will be no contribution of wood
-
-** the sections that intersect the rock geology in the baricenter of the bankfull will be left as they are, inundated width is the same as bankfull width
-
-** the sections that intersect the rock on the new vertexes should be cut to fill only the areas where there are possible erodible geological formations **-> NOT YET IMPLEMENTED!!**
-
+ * the sections that intersect the rock geology in the baricenter of the bankfull will be left as they are, inundated width is the same as bankfull width
+ * the sections that intersect the rock on the new vertexes should be cut to fill only the areas where there are possible erodible geological formations **-> NOT YET IMPLEMENTED!!**
 * the increased channel width has to be calculated on the original channel section: the bankfull sections have to be extended on both sides to reach the new channel width.
 
 The results of the first implementation of the module on the testarea are the following:
 
-1. the network points with the attribute of inundation width
+1. the network points with the attribute of inundation width calculated considering the superficial geology
+![example of classification of channel points with inundation width](gsoqc2014imgs/11_pointnet_inund_width.png)
 
-![test text](wiki/gsoqc2014imgs/01_bankfull_polygon.png)
-
-2. the channel sections with the length of inundation width (as the attribute of the network point) calculated considering the superficial geology
+2. the channel sections with the length of inundation width (same as the attribute of the network point) calculated considering the superficial geology
+![example of extracted inundated channel sections](gsoqc2014imgs/12_sections_inund_width.png)
 
 3. the same channel sections visualized on an orthophoto
+![example of extracted inundated channel sections](gsoqc2014imgs/12_sections_inund_width_ortho.png)
 
 4. a zoom on a section where there is a fixed value of channel width (bridge or check dam) that can not change due to flooding events (possible critical sections).
+![example of managing fixed width sections: bridges and dams](gsoqc2014imgs/14_sections_inund_bridge.png)
 
+I also added some pictures with the results of the analysis to the previous state of the art of the project.
+
+## Work-plan for next week
+I will go on with the implementation of this module for the missing parts and then finish the design of the development of the next steps: large wood recruitment and propagation downstream.
 
 
 # Weekly report 2014/06/20
@@ -50,6 +90,11 @@ During this week I:
 * started to develop the module for the evaluation of the average slope in each section.
 
 The module developed this week evaluates the local channel slope in each point of the channel network. This is the starting point for the procedure to evaluate the average channel slope in each section considering also the surrounding cells (upstream and downstream). 
+
+![example of evaluation of local slope for network points](gsoqc2014imgs/06_channel_points_bankfull_slope.png)
+
+As you can see the local slope is coherent with what reported in the orthophoto because high values of slope (red 
+dots) are localized where there are dams along the stream network.
 
 The average slope will be calculated in the next module together with the inundation width which requires almost the same background elaborations on channel points.
 
@@ -72,13 +117,24 @@ Dams and bridges are georeferenced with GPS or other technique and they can be n
 The evaluation of the new channel width is done differently for dams and bridges:
 
 * check dams: a fixed, constant width is used
+
+![example of attributes table of check dams layer](gsoqc2014imgs/03_dams.png)
+
 * bridges: the attribute of the bridges layer containing the length is used.
+
+![example of attributes table of bridges layer](gsoqc2014imgs/03_bridges.png)
+
 
 If the bridges do not have the information of their length they will not be considered, but they are added to an output layer with all the problematic bridges. In this way they are easily recognized and in some cases the length of the bridge could be updated by the user before running the simulation again.
 
 The outputs of the module are:
 
 * the network points layer with the attribute of the bankfull width and the width of bridges and check dams
+
+![example of attributes table of point network for bridges](gsoqc2014imgs/08_channel_section_bridges.png)
+
+![example of attributes table of point network for check dams](gsoqc2014imgs/09_channel_section_dams.png)
+
 * the layer of bridges without the length attribute.
 
 
@@ -93,10 +149,17 @@ There are also some minor fixes to do on the module developed this week.
 # Weekly report 2014/06/06
 
 The module developed during this week is the module to extract the bankfull width for each section of the stream network. Bankfull width is extracted from the bankfull polygon layer.
+
+![example of digitalized bankfull polygon](gsoqc2014imgs/01_bankfull_polygon.png)
+
 The inputs of the model are the extracted network and the bankfull polygons and they usually become from different sources:
 
 * bankfull layer is derived from orthofoto, satellite data or hydraulics models
 * network layer is usually extracted from DTM using geomorphological functions based on elevation and flow directions.
+
+An example of how different are the two information is the following:
+
+![example of bankfull polygon and extracted network](gsoqc2014imgs/02_bankfull_extnet.png)
 
 The different origin of the input data can be a source of problems. There are different situations to handle:
 
@@ -110,7 +173,13 @@ If the channel and the bankfull polygon are too far (maxdist) or if there are ot
 The outputs of the module are:
 
 * the network points layer with the attribute of the bankfull width
+
+![example of extracted bankfull width](gsoqc2014imgs/05_channel_points_bankfull_width.png)
+
 * the sections in the bankfull polygon from which the width is calculated for each point
+
+![example of extracted bankfull width](gsoqc2014imgs/07_channel_section_bankfull.png)
+
 * the problematic points layer with the points where the program was not able to define a bankfull section.
 
 There is an additional attribute to the main output network point layer which defines the origin of the bankfull width. At present, it is fixed to a value of 0. This value will be updated in the next module to consider if in the section there are human structures that force the bakfull width to a defined width (bridges or check dams).
@@ -142,6 +211,7 @@ Stream network position is the core of the model, usually it is derived using hy
 1. JGrassTools library already contains a module which can be used to convert raster network into a vector network with links orientated from upstream (startpoint) to downstream (endpoint) and some attributes, in particular the hierarchical classification of each link of the network. This module is called NetworkAttributesBuilder. The second module I developed is a simple call to the already existing module to create the vector of the network. In this call I set up as constant some fields of the original module that are not used in the following workflow (LW02_NetworkAttributesBuilder)
 
 2. the evaluation of the width of the bankfull and the output inundated areas will be done for each section of the network. Therefore, the third module I developed is a module to extract each point along the network with the original attributes of the line stream and an additional attribute referring to the position of the point in the link (progressive distance of each point from the starting node) (LW03_NetworkHierarchyToPointsSplitter).
+
 
 
 ## Work-plan for next week
