@@ -31,7 +31,9 @@ The result of the application of the module for merging and removing holes in th
 
 ![inundated polygons merged and without holes](gsoqc2014imgs/16_merged_polygon.png)
 
+## Work-plan for next week
 
+I will start with the development of the next steps: large wood recruitment and propagation downstream.
 
 # Weekly report 2014/06/27
 
