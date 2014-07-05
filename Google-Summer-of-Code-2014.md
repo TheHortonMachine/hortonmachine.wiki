@@ -1,3 +1,38 @@
+# Weekly report 2014/07/05
+This week I finished the development of the tool for the evaluation of inundation areas started last week. 
+
+The model developed is LW07_NetworkBufferWidthCalculator and it calculates the possible inundated areas considering also the superficial geological formations (only alluvial areas). 
+
+The inputs of the model are:
+
+* shapefile of the network points
+* shapefile of the bankfull sections
+* shapefile of the superficial geological formations: the shapefile should contain the polygons in the areas of interest where there is no rock and erosion phenomena can occur.
+
+The outputs of the model are:
+
+* shapefile of the network points with two additional parameters, average channel slope and possible inundation width
+* shapefile of the inundation sections: line segments with the maximum extension of the water calculated using the power law
+* shapefile of the inundated areas: polygons of the inundated areas along the channel network.
+
+Unfortunately the extracted polygons of the model are disjointed and irregular (see figure below) so I had to develop a new module to merge the inundated polygons and remove the holes in the new geometries. 
+
+
+
+This module is called LW08_NetworBufferMergerHolesRemover and the input is:
+
+* shapefile of the inundated areas output of the module LW07_NetworkBufferWidthCalculator
+
+And in output:
+
+* shapefile of the inundated areas merged and without holes.
+
+The result of the application of the module for merging and removing holes in the test area is this:
+
+
+
+
+
 # Weekly report 2014/06/27
 
 This week I started the development of the tool for the evaluation of inundation areas using a power law based on bankfull width and channel slope. The parameters of the power law should be derived from field observations and so they have to be input parameters.
