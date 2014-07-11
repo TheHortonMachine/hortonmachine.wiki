@@ -19,7 +19,7 @@ The output is the map of the stability classes for the given input precipitation
 * 4: unstable.
 
 ### DOWNSLOPE CONNECTIVITY INDEX
-Input raster maps:
+This is an other module of the JGrassTools library which requires in input some raster maps:
 
 * flowdirections
 * network
@@ -43,6 +43,10 @@ At the moment the vegetation parameters are two:
 * total timber volume
 
 but it would be possible to add some other percentiles for the vegetation height in the future depending on the results of the application of this model.
+
+## Work-plan for next week
+I would fix some minor issues on this module and go on with the propagation along the channel network of the woods and the identification of the critical sections. I am not sure that I will finish this last module next week and probably I would use one of the weeks dedicated to the testing to finalize it.
+
 
 
 # Weekly report 2014/07/05
