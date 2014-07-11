@@ -1,3 +1,50 @@
+# Weekly report 2014/07/11
+This week I started with the implementation of the last modules for the evaluation of Large Wood recruitment and propagation along the network. 
+The steps for the evaluation of the amount of LW from the hillslopes in each section are:
+
+1. evaluation of unstable areas: use of shalstab model (or any other stability model)
+2. evaluation of the downslope component of the connectivity index for each pixel (Cavalli et al., 2013)
+3. extract subbasins for each point of the channel network
+4. extract the unstable and connected areas: distinguish between the pixels inside the inundated polygon (always connected) and outside (connected only if the connectivity index is less than a threshold)
+5. extract vegetation height and forest stand volume on unstable connected area
+6. assign these attributes to the network points.
+
+## SHALSTAB
+I prepared all the input for running the Shalstab model of the JGrassTools.
+The output is the map of the stability classes for the given input precipitation:
+
+* 1: unconditionally unstable
+* 2: unconditionally stable
+* 3: stable
+* 4: unstable.
+
+## DOWNSLOPE CONNECTIVITY INDEX
+Input raster maps:
+
+* flowdirections
+* network
+* slope
+* weights: shalstab stability classes reclassified: 1 -> stable pixels, 100 -> unstable pixels
+
+Output: Log of the downslope connectivity map.
+
+## EVALUATION OF LW RECRUITMENT FROM HILLSLOPES
+### EXTRACT THE UNSTABLE/CONNECTED AREAS FOR EACH NETWORK POINT
+I developed the module LW09_AreaToNetpointAssociator which extracts the subbasin closing at each network point and evaluates the unstable areas inside it. Unstable areas are those:
+- with a value of connectivity lower than a threshold
+- inside the inundated polygon.
+
+### CALCULATE OF MEDIAN VEGETATION HEIGHT AND TOTAL TIMBER VOLUME
+This second part of the module LW09_AreaToNetpointAssociator extracts the vegetation parameters on unstable areas
+for each subbasin and adds these values as attributes to the input network point layer.
+At the moment the vegetation parameters are two:
+
+* median of vegetation height
+* total timber volume
+
+but it would be possible to add some other percentiles for the vegetation height in the future depending on the results of the application of this model.
+
+
 # Weekly report 2014/07/05
 This week I finished the development of the tool for the evaluation of inundation areas started last week. 
 
