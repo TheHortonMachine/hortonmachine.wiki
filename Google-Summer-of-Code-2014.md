@@ -9,7 +9,7 @@ The steps for the evaluation of the amount of LW from the hillslopes in each sec
 5. extract vegetation height and forest stand volume on unstable connected area
 6. assign these attributes to the network points.
 
-## SHALSTAB
+### SHALSTAB
 I prepared all the input for running the Shalstab model of the JGrassTools.
 The output is the map of the stability classes for the given input precipitation:
 
@@ -28,13 +28,13 @@ Input raster maps:
 
 Output: Log of the downslope connectivity map.
 
-## EVALUATION OF LW RECRUITMENT FROM HILLSLOPES
-### EXTRACT THE UNSTABLE/CONNECTED AREAS FOR EACH NETWORK POINT
+### EVALUATION OF LW RECRUITMENT FROM HILLSLOPES
+#### Extract the unstable/connected areas for each network point
 I developed the module LW09_AreaToNetpointAssociator which extracts the subbasin closing at each network point and evaluates the unstable areas inside it. Unstable areas are those:
 - with a value of connectivity lower than a threshold
 - inside the inundated polygon.
 
-### CALCULATE OF MEDIAN VEGETATION HEIGHT AND TOTAL TIMBER VOLUME
+#### Calculate of the median vegetation height and total timber volume
 This second part of the module LW09_AreaToNetpointAssociator extracts the vegetation parameters on unstable areas
 for each subbasin and adds these values as attributes to the input network point layer.
 At the moment the vegetation parameters are two:
