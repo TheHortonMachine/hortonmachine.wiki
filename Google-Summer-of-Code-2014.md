@@ -18,7 +18,7 @@ The output is the map of the stability classes for the given input precipitation
 * 3: stable
 * 4: unstable.
 
-## DOWNSLOPE CONNECTIVITY INDEX
+### DOWNSLOPE CONNECTIVITY INDEX
 Input raster maps:
 
 * flowdirections
