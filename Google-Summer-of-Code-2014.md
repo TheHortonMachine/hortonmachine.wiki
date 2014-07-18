@@ -1,3 +1,28 @@
+# Weekly report 2014/07/18
+This week I continued with the fixing and implementation of the last modules for the evaluation of Large Wood recruitment and propagation along the network. Unfortunately, I was blocked on an issue on the module for Large Wood recruitment (LW09_AreaToNetpointAssociator) and wasn't able to finish the implementation of the module for the propagation of wood along the network.
+
+In the meanwhile I collected all the data on a testing region, DSM (Digital Surface Model) and TSV (Total Stand Volume) are now available for testing.
+
+I started the implementation of the last module LW10_NetworkPropagator but I am having some problems in the navigation of the network using the Pfafstetter enumeration and the tools already implemented in the JGrasstools library.
+
+The module for the the propagation consider in input:
+
+* the shapefile of the network points with all the attributes added in the previous modules
+
+And writes in output:
+
+* a new version of the network points with 3 additional attributes:
+
+** iscriticl: 1 is for sections critical for local parameters, 0 non critical sections
+** iscriticg: 1 is for sections critical for propagation from upstream, 0 non critical sections
+** critsource: identification of the section from which the wood that makes the current section critical comes from
+
+
+
+## Work-plan for next week
+I would finish the implementation of the module for the propagation of the wood along the network and the identification of the critical sections.
+
+
 # Weekly report 2014/07/11
 This week I started with the implementation of the last modules for the evaluation of Large Wood recruitment and propagation along the network. 
 The steps for the evaluation of the amount of LW from the hillslopes in each section are:
