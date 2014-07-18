@@ -7,9 +7,9 @@ I started the implementation of the last module LW10_NetworkPropagator but I am 
 
 The module for the the propagation consider the median of the height of the unstable vegetation coming from the hillslopes in each section (stored in the attribute MEDIAN of the network point layer) and the width of the section as local parameters, the maximum between the median of the vegetation on the current section and the vegetation coming from upstream as global parameters. A section is considered critical if either the local height of the vegetation or the height of the vegetation coming from upstream are greater than the section width.
 
-The in input of the module are:
+The in input of the module is:
 
-* the shapefile of the network points with all the attributes added in the previous modules
+* the shapefile of the network points with all the attributes added in the previous modules, in particular:
 
  * section width
  * median of vegetation height
@@ -17,12 +17,11 @@ The in input of the module are:
 
 And writes in output:
 
-* a new version of the network points with 3 additional attributes:
+* a new version of the network points layer with 3 additional attributes:
  
  * iscriticl: 1 is for sections critical for local parameters, 0 non critical sections
  * iscriticg: 1 is for sections critical for propagation from upstream, 0 non critical sections
- * critsource: identification of the section from which the wood that makes the current section critical comes from
-
+ * critsource: identification of the section from which the wood that makes the current section critical comes from.
 
 
 ## Work-plan for next week
