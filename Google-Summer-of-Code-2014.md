@@ -12,10 +12,10 @@ The module for the the propagation consider in input:
 And writes in output:
 
 * a new version of the network points with 3 additional attributes:
-
-** iscriticl: 1 is for sections critical for local parameters, 0 non critical sections
-** iscriticg: 1 is for sections critical for propagation from upstream, 0 non critical sections
-** critsource: identification of the section from which the wood that makes the current section critical comes from
+ 
+ * iscriticl: 1 is for sections critical for local parameters, 0 non critical sections
+ * iscriticg: 1 is for sections critical for propagation from upstream, 0 non critical sections
+ * critsource: identification of the section from which the wood that makes the current section critical comes from
 
 
 
