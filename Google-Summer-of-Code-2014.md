@@ -5,9 +5,15 @@ In the meanwhile I collected all the data on a testing region, DSM (Digital Surf
 
 I started the implementation of the last module LW10_NetworkPropagator but I am having some problems in the navigation of the network using the Pfafstetter enumeration and the tools already implemented in the JGrasstools library.
 
-The module for the the propagation consider in input:
+The module for the the propagation consider the median of the height of the unstable vegetation coming from the hillslopes in each section (stored in the attribute MEDIAN of the network point layer) and the width of the section as local parameters, the maximum between the median of the vegetation on the current section and the vegetation coming from upstream as global parameters. A section is considered critical if either the local height of the vegetation or the height of the vegetation coming from upstream are greater than the section width.
+
+The in input of the module are:
 
 * the shapefile of the network points with all the attributes added in the previous modules
+
+ * section width
+ * median of vegetation height
+ * channel enumeration (Pfafstetter index).
 
 And writes in output:
 
