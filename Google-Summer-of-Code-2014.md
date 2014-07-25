@@ -14,7 +14,9 @@ The modules developed during the GSoC2014 are:
 * LW09_AreaToNetpointAssociator
 * LW10_NetworkPropagator
 
-Starting from the DTM, DSM, FSV and the polygon of the bankfull area it is possible, with the developed tools, to extract the main geomorphological attributes and then evaluate the stability of the hillslopes and the presence of vegetation on unstable areas. These are the information needed for the localization of the critical section and the evaluation of the total amount of wood accumulated in each of these critical sections.
+Starting from the DTM, DSM, FSV and the polygon of the bankfull area it is possible, with the developed tools, to extract the main geomorphological attributes and then evaluate the stability of the hillslopes and the presence of vegetation on unstable areas. 
+
+These are the information needed for the **localization of the critical section** and the evaluation of the **total amount of wood accumulated** in each of these critical sections.
 
 The results of running the whole chain of the modules are:
 
