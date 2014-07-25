@@ -1,3 +1,18 @@
+# Weekly report 2014/07/25
+This week I finalized the first draft of all the modules for the evaluation of the Large Wood recruitment and propagation along the network.
+
+The results of running the whole chain of the modules are:
+
+1. the localization of the critical section for the wood propagation
+![critical sections](gsoqc2014imgs/20_critical_sections.png)
+
+2. the evaluation of the volume of biomass accumulated in each critical section as the sum of the contribution coming from the local hillslopes and from upstream
+![cumulated volume](gsoqc2014imgs/22_critical_volume.png)
+
+
+## Work-plan for next week
+I would start to write the documentation and check the scientific meaning of the results, in case fix some minor bug coming from testing and evaluating different situations.
+
 # Weekly report 2014/07/18
 This week I continued with the fixing and implementation of the last modules for the evaluation of Large Wood recruitment and propagation along the network. Unfortunately, I was blocked on an issue on the module for Large Wood recruitment (LW09_AreaToNetpointAssociator) and wasn't able to finish the implementation of the module for the propagation of wood along the network.
 
