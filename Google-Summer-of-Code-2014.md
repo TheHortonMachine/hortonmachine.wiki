@@ -4,6 +4,10 @@ This week I finalized the first draft of all the modules for the evaluation of t
 The results of running the whole chain of the modules are:
 
 1. the localization of the critical section for the wood propagation
+
+ * red dots: critical sections
+ * blue dots: non critical sections
+
 ![critical sections](gsoqc2014imgs/20_critical_sections.png)
 
 2. the evaluation of the volume of biomass accumulated in each critical section as the sum of the contribution coming from the local hillslopes and from upstream
