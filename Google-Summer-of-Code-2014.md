@@ -11,6 +11,9 @@ The results of running the whole chain of the modules are:
 ![critical sections](gsoqc2014imgs/20_critical_sections.png)
 
 2. the evaluation of the volume of biomass accumulated in each critical section as the sum of the contribution coming from the local hillslopes and from upstream
+
+ * red and dark orange are the higher volumes
+
 ![cumulated volume](gsoqc2014imgs/22_critical_volume.png)
 
 
