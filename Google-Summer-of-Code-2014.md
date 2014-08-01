@@ -1,3 +1,12 @@
+# Weekly report 2014/08/01
+This week I started to write the documentation of the tools and to fix some minor bugs in documentation and usage. 
+
+The documentation will be available as pdf file, I am writing a tutorial in latex with the step by step usage of the tools and some explanation of the methodology implemented. While writing the documentation I am also fixing some minor problems in the documentation of the code and in the usage, mainly missing input parameters.
+
+## Work-plan for next week
+I would go on with the documentation and fix some minor bugs found while testing different combinations of parameters.
+
+
 # Weekly report 2014/07/25
 This week I finalized the first draft of all the modules for the evaluation of the Large Wood recruitment and propagation along the network.
 
