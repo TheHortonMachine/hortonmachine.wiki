@@ -1,3 +1,13 @@
+# Weekly report 2014/08/08
+This week I finished the first draft of the documentation of the tools and the fix of minor bugs in documentation and usage.
+
+The first draft of the manual is available at:
+![pdftutorial](gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)
+
+## Work-plan for next week
+I would correct the documentation and finish the project with a test on a new area.
+
+
 # Weekly report 2014/08/01
 This week I started to write the documentation of the tools and to fix some minor bugs in documentation and usage. 
 
