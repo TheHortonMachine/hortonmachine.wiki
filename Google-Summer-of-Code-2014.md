@@ -2,8 +2,9 @@
 This week I finished the first draft of the documentation of the tools and the fix of minor bugs in documentation and usage.
 
 The first draft of the manual is available at:
-[PDF document ^ (gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)]
+[PDF document ^ (/gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)]
 [http://www.wikipedia.org Wikipedia]
+[/gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf]
 
 ## Work-plan for next week
 I would correct the documentation and finish the project with a test on a new area.
