@@ -3,7 +3,8 @@ This week I finished the first draft of the documentation of the tools and the f
 
 The first draft of the manual is available at:
 ![pdftutorial](gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)
-![PDF||spacekey:pagetitle^(gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)|download pdf]
+[PDF document about linking to attachments|^(gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)]
+![Google Summer of Code 2014^(gsoqc2014imgs/tutorial_LW_recruitment_GSoC.pdf)|download pdf]
 
 ## Work-plan for next week
 I would correct the documentation and finish the project with a test on a new area.
