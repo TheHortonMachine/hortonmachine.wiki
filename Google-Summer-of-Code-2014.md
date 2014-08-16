@@ -1,3 +1,11 @@
+# Weekly report 2014/08/16
+This week I did some testing of the modules on other two test areas.
+
+## Work-plan for next week
+Finish the testing and do the final evaluation.
+
+
+
 # Weekly report 2014/08/08
 This week I finished the first draft of the documentation of the tools and the fix of minor bugs in documentation and usage.
 
