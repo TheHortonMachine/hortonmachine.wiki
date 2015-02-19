@@ -1,0 +1,22 @@
+.. contents::
+
+**WORK IN PROGRESS**
+
+
+
+
+Zoo-Project powered JGrasstools
+---------------------------------
+
+**Projects involved**
+
+`Zoo-project <http://zoo-project.org/>`_ and JGrasstools
+
+**Proposal**
+
+The JGrasstools project works mainly from the Spatial Toolbox of uDig. Its modularity and highly annotated nature makes it possible to adapt quite easily to other toolboxes. One example has been the adaptation to the `Geotools Process API <http://docs.codehaus.org/display/GEOTOOLS/Process+API>`_. The JGrasstools project would benefit a lot from the possibility to be used within a `WPS <http://en.wikipedia.org/wiki/Web_Processing_Service>`_ environment.
+The proposal is to integrate the JGrasstools libraries to be able to work inside the `Zoo-project <http://zoo-project.org/>`_ to serve its modules under the WPS standard.
+
+**Mentors**
+
+Andrea Antonello
