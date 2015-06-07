@@ -1,3 +1,52 @@
+# Weekly report 2015/06/07
+
+##What do I have completed this week?
+
+#Model specifications
+The 1D model I will integrate in the JGrassTools library will be based on the Saint Venant equations. These equations are derived from the Reynolds equations with the following hypothesis:
+
+- uni directional flow
+- unique average velocity on the entire sections
+
+The whole domain, longitudinal coordinate of the river, will be discretized into irregular segments (different width) and a schema at finite difference will be used for solving the equations.
+The system will require the user to specify both the initial and the boundary conditions to use as starting point for the simulations.
+
+The model will be a simple solution of the Saint Venant equations for the 1D flow, but I will include the possibility to specify for each section if there are inflow or outflow and in case to read a file with the discharge to add/subtract to the main flow at each timestep. 
+
+The main input parameters of the 1D hydraulic model are:
+
+- the parameters of the sections: position, geometry, physical parameters
+- the position and hydraulic hydrograph of the inflows
+- the position and hydraulic hydrograph of the outflows
+
+The output:
+
+- the discharge in each cross section
+- the water level in each cross section.
+
+#Section extractor
+There is an existing module in the JGrassTools library called HecrasInputBuilder which creates the input file for the Hecras model basically extracting the sections and the required parameters from:
+- DTM
+- shapefile with the river line
+- shapefile with the bridges.
+
+Using this tool it is possible to extract the sections at regular steps along the river network or to extract the characteristics of a given set of sections.
+
+The tool to extract the sections for the model of Saint Venant will be based on the existing one by extending HecrasInputBuilder or simply by calling the common procedures in the new model.
+
+
+##What am I going to achieve for next week?
+Next week I will:
+- continue studying the Saint Venant equations and the finite difference schema to be implemented in the new model
+- study the existing HecrasInputBuilder and decide with my mentor the best solution to implement the required functionalities
+
+
+##Is there any blocking issue?
+This model will require a lot of interaction with the user via GUI so there is the need to clarify with my mentors which will be the focus of the work before proceeding with the development: algorithm or GUI.
+
+
+
+
 # Weekly report 2015/05/31
 
 ##What do I have completed this week?
