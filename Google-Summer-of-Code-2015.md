@@ -1,3 +1,19 @@
+# Weekly report 2015/06/14 & 2015/06/21
+
+##What do I have completed this week?
+I worked on the HecrasInputBuilder and did a huge refactor and fixing/enhancement of the hecras section extractor to be a generic purpose river sections extractor.
+The new module is OmsRiverSectionsExtractor and can be used to prepare the sections for Hecras and also for my 1D hydraulic model.
+Then I had to adapt the Hecras extractor to use as input the output of the new module.
+
+##What am I going to achieve for next week?
+Next week I will:
+- continue studying the Saint Venant equations and the finite difference schema to be implemented in the new model
+
+
+##Is there any blocking issue?
+I will be on Honeymoon from 17th Juny to 3dr of July.
+
+
 # Weekly report 2015/06/07
 
 ##What do I have completed this week?
