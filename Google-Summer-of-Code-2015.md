@@ -1,4 +1,4 @@
-# Weekly report 2015/06/14 & 2015/06/21
+# Weekly report 2015/06/14-21
 
 ##What do I have completed this week?
 I worked on the HecrasInputBuilder and did a huge refactor and fixing/enhancement of the hecras section extractor to be a generic purpose river sections extractor.
