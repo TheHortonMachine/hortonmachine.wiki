@@ -31,10 +31,10 @@ I started the implementation of the main 1D hydraulic model.
 * outputFile: the output file with discharge and water level for each section and for each timestep
 
 ###Description of the implementation of the model
-The main section of the hydraulic model are:
+The main sections of the hydraulic model are:
 
 1. definition and initialization of the variables
-2. evaluation of the initial conditions: the hypotesis is a steady flow in all the sections with the discharge corresponding to the first value of the discharge serie of data, the formula used for this calculation is the one of Gaukler and Stricler
+2. evaluation of the initial conditions: the hypotesis is the steady flow in all the sections with the discharge corresponding to the first value of the discharge serie of data, the formula used for this calculation is the one of Gaukler and Strickler
 3. check for lateral contributes (confluences, intake or offtake)
 4. manage the main cycle of the simulation: call the method for the evaluation of the water level in each section considering the current flow and boundary conditions.
 
@@ -44,7 +44,7 @@ Next week I will:
 - start coding the method for the solution of the Saint Venant equations
 
 ##Is there any blocking issue?
-I will participate to FOSS4G-EU in Como and have a presentation on Thursday.
+I will participate to FOSS4G-EU in Como the whole week, I have a presentation on Thursday and I will participate to the codesprint on Saturday.
 
 
 # Weekly report 2015/06/14-21
