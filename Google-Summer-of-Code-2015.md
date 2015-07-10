@@ -3,7 +3,28 @@
 ##What do I have completed this week?
 I worked on the HecrasInputBuilder and did a huge refactor and fixing/enhancement of the hecras section extractor to be a generic purpose river sections extractor.
 The new module is OmsRiverSectionsExtractor and can be used to prepare the sections for Hecras and also for my 1D hydraulic model.
-Then I had to adapt the Hecras extractor to use as input the output of the new module.
+
+###Input
+
+* inElev: the raster map of elevation
+* inRiver: the vector (line) map of the main stream river of which the sections have to be extracted
+* inBridges: the vector (point) map of bridges sections to consider
+* inSections: the vector (line) map of sections to consider. If supplied, they are used instead of extracting at a given interval, the sections need to be created with this same module in a previous run
+
+###Parameters
+
+* pSectionsIntervalDistance: the distance between the extracted sections
+* pSectionsWidth: the section width
+* pBridgeBuffer: the buffer to use for bridges
+* fBridgeWidth: the bridge width
+
+###Output
+
+* outSections: the extracted section lines
+* outSectionPoints: the points of the extracted sections (with the elevation in the attribute table)
+* outRiverPoints: the extracted points on the main stream (with the elevation in the attribute table).";
+
+With these changes I also had to adapt the Hecras extractor to use as input the output of the new module.
 
 ##What am I going to achieve for next week?
 Next week I will:
