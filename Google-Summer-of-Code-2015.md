@@ -1,3 +1,40 @@
+# Weekly report 2015/07/12
+
+##What do I have completed this week?
+I started the implementation of the main 1D hydraulic model.
+
+###Input
+
+####Vector maps output of the OmsRiverSectionsExtractor
+
+* inRiverPoints: the main stream river points (with the elevation in the attribute table)
+* inSections: the section lines
+* inSectionPoints: the section points (with the elevation in the attribute table)
+
+####Data files for initial and boundary conditions
+
+* inDischarge: the input head discharge
+* inDownstreamLevel: the input downstream level
+
+####Data files for external contribution (confluence, tribute or offtake)
+
+* inLateralId2DischargeMap: lateral discharge tribute or offtake section discharge values for each ID
+* inConfluenceId2DischargeMap: lateral immission from confluences discharge values for each ID
+
+###Parameters
+
+* pDeltaTMillis: internal time inteval for simulations in milliseconds
+
+
+###Output
+
+* outputFile: the output file with discharge and water level for each section and for each timestep
+
+
+
+
+
+
 # Weekly report 2015/06/14-21
 
 ##What do I have completed this week?
