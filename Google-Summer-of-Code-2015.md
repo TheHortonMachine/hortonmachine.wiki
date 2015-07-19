@@ -1,3 +1,35 @@
+# Weekly report 2015/07/19
+
+##What do I have completed this week?
+I participated to the FOSS4G2015-EU in Como and did a presentation containing also some tools I developed during the GSoC of the last year.
+During the free time and the code spint of Saturday:
+
+- fixed some issues in the implemented code for solving the Saint Venant equations
+- fixed the documentation of the developed code
+
+The workflow of the method to solve the equations of Saint Venant is:
+
+1. call the method wettedArea to evaluate all the variables dependent from water depth and geometries of the section, the result are stored in the idrgeo matrix
+2. calculate the vector of the average velocity on the section (U) for the timestep n
+3. calculate the explicit part of the dissipative term (GAM) at time n in the intermediate sections
+4. call the FQ function to solve the finite difference operator upwind for the timestep n
+5. define the coefficients of the matrix and the denominate number as a function of the boundary conditions (upstream and downstream)
+6. solve the tridiagonal system to calculate the water depth at timestep n+1 through the method ris_sistema
+7. calculate the discharge and the velocity for the timestep n+1 considering the water depth and the geometry of the sections
+8. verify to respect the Courant condition
+The code is still a working progress, and it needs to be fixed and tested during the next week, after developing the remaining parts.
+
+##What am I going to achieve for next week?
+Next week I will:
+- fix some issues on the developed code for the solution of the Saint Venant equations
+- continue coding the method for the solution of the Saint Venant equations
+- start developing the method for solving the finite difference operator with a discretization upwind
+
+##Is there any blocking issue?
+Finally no blocking issue this week!
+
+
+
 # Weekly report 2015/07/12
 
 ##What do I have completed this week?
