@@ -1,14 +1,13 @@
 # Weekly report 2015/07/26
 
 ##What do I have completed this week?
-- fixed some issues in the implemented code for solving the Saint Venant equations
 - continued coding the method for the solution of the Saint Venant equations
-- developing the method for solving the finite difference operator with a discretization upwind
+- developed the method for solving the finite difference operator with a discretization upwind
 - looked for some data for testing
 
 ##What am I going to achieve for next week?
 Next week I will:
-- fix all the issues contained in the developed code
+- start fixing the issues contained in the developed code
 - prepare real data for testing
 - start testing with real data
 
