@@ -1,3 +1,21 @@
+# Weekly report 2015/08/02
+
+##What do I have completed this week?
+- finalized the adaption of the HecrasInputBuilder to the new generic section extractor of the JGrassTools
+- found some input data for testing on the Adige river (Italy)
+- fixed the input data and extracted the module to modules package: moved the main algorithm in the OmsSaintGeo class and moved the input/output in SaintGeo
+- added timeseries reading parts for inputs (discharge, water level)
+- fixed some bugs in the main algorithm on the indexes of the sections points for solving the finite difference schema.
+
+##What am I going to achieve for next week?
+Next week I will:
+- continue the testing with real data and verify the results
+- start adding the inflow and outflow with timeseries data
+
+##Is there any blocking issue?
+No blocking issue.
+
+
 # Weekly report 2015/07/26
 
 ##What do I have completed this week?
