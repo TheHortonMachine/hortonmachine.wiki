@@ -1,3 +1,20 @@
+# Weekly report 2015/08/09
+
+##What do I have completed this week?
+- fixed some bugs in the main algorithm to have fisically coherent results
+- split the output in two different files to divide the quantities related to water depth and those related to dicharge
+- added timeseries reading parts for inputs lateral inflow and outflow
+- started testing on real data
+
+##What am I going to achieve for next week?
+Next week I will:
+- continue the testing with real data
+- finalize the code with last bugs 
+
+##Is there any blocking issue?
+No blocking issue.
+
+
 # Weekly report 2015/08/02
 
 ##What do I have completed this week?
