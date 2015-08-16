@@ -5,6 +5,59 @@
 - tested with real data
 - started the documentation of the module in the wiki
 
+The module developed during this GSoC2015 is SaintGeo, a simple 1D hydraulic model based on the equations of Saint Venant. 
+
+### INPUT
+
+- inRiverPoints: the shapefile containing the points of the main stream river starting from upstream with as attributes:
+   
+   * sectionid: ID of the corresponding section
+
+   * prog: progressive distance from upstream
+
+   * elev: elevation of the river point
+
+- inSections: the shapefile containing the linestring of the sections with as attributes:
+   
+   * sectionid: ID of the section
+
+   * prog: progressive distance from upstream
+
+- inSectionsPoints: the shapefile containing the measured points of each section with as attributes:
+
+   * index: progressive id of the point inside the section starting from left bank looking the river from upstream
+ 
+   * elev: elevation of the section point
+  
+   * sectionid: ID of the section of which the point belongs
+
+   * prog: progressive distance from upstream
+
+These first three inputs can be calculated using the module RiverSectionsExtractor which can be used also to prepare the inputs for running HECRAS.
+
+- inDischarge: input CSV file containing the head discharge in m3/s
+
+- inDownstreamLevel: input CSV file containing the downstream levels as elevation above sea level
+
+- inLateralId2Discharge: input CSV file containing the lateral discharge contributes or offtakes and the ID of the referencing sections
+
+- inConfluenceId2Discharge: input CSV file containing the discharge coming from the lateral immission from confluences and the ID of the referencing sections
+
+
+###OUTPUT
+
+- outputLevelFile: output file with levels
+
+- outputDischargeFile: output file with the quantities related to discharge
+
+
+
+
+
+
+
+
+
 ##What am I going to achieve for next week?
 Next week I will:
 - continue the testing with real data
