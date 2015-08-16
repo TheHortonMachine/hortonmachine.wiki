@@ -9,7 +9,7 @@
 
 The module developed during this GSoC2015 is SaintGeo, a simple 1D hydraulic model based on the equations of Saint Venant. 
 
-### INPUT
+### Input
 
 - inRiverPoints: the shapefile containing the points of the main stream river starting from upstream with as attributes:
    
@@ -46,7 +46,7 @@ These first three inputs can be calculated using the module RiverSectionsExtract
 - inConfluenceId2Discharge: input CSV file containing the discharge coming from the lateral immission from confluences and the ID of the referencing sections
 
 
-###OUTPUT
+###Output
 
 - outputLevelFile: output file with levels
 
@@ -69,21 +69,16 @@ The basic profile of the river (red) with the water level corresponding to three
 In **SaintGeo** there is the possibility to add the contributes of the confluences. To do this it is necessary to identify the river section where the confluence is located and insert the contributing discharge. The output is somthing like here:
 ![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali.png)
 
-Where the profiles increase in corrispondence of the confluences, the influence of the incoming discharge is limited to downstream because we are working with a supercritical flow.
+where the profiles increase in corrispondence of the confluences. The influence of the incoming discharge is limited to downstream because we are working with a supercritical flow.
 
 **SaintGeo** can be used also to simulate non natural situations, where there are offtakes of water from the river (e.g. hydropower or irrigation use). Here are two different examples where the discharge taken form the river is equal and less than the flowing discharge.
 ![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali_in_out10.png)
 ![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali_in_out25.png)
 
 
-
 ##What am I going to achieve for next week?
 Next week I will:
-- continue the testing with real data
-- fix the documentation on the wiki
- 
-debugging
-finishing documentation
+- fix the documentation
 
 ##Is there any blocking issue?
 No blocking issue.
