@@ -53,6 +53,7 @@ These first three inputs can be calculated using the module RiverSectionsExtract
 - outputDischargeFile: output file with the quantities related to discharge
 
 
+###Description
 The module now works only considering two boundary conditions 
 
 - upstream discharge
