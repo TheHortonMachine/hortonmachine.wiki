@@ -1,3 +1,26 @@
+# Weekly report 2015/08/16
+
+##What do I have completed this week?
+- fixed/updated the documentation in the source code
+- tested with real data
+- started the documentation of the module in the wiki
+
+##What am I going to achieve for next week?
+Next week I will:
+- continue the testing with real data
+- fix the documentation on the wiki
+ 
+debugging
+finishing documentation
+
+##Is there any blocking issue?
+No blocking issue.
+
+
+
+
+
+
 # Weekly report 2015/08/09
 
 ##What do I have completed this week?
