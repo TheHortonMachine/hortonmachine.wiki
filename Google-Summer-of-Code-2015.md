@@ -5,6 +5,8 @@
 - tested with real data
 - started the documentation of the module in the wiki
 
+##SAINTGEO
+
 The module developed during this GSoC2015 is SaintGeo, a simple 1D hydraulic model based on the equations of Saint Venant. 
 
 ### INPUT
@@ -51,10 +53,27 @@ These first three inputs can be calculated using the module RiverSectionsExtract
 - outputDischargeFile: output file with the quantities related to discharge
 
 
+The module now works only considering two boundary conditions 
 
+- upstream discharge
 
+- downstream water level
 
+and can be used for supercritical and subcritical flow regimes.
 
+An example of application of **SaintGeo** on a supercritical discharge is reported in the following pictures.
+
+The basic profile of the river (red) with the water level corresponding to three different timesteps (t=0, t=177 h and t=359 h): as you can see from the image the downstream condition is never used and all is controlled from upstream (supercritical flow).
+![basic_profile](gsoqc2015imgs/a_profile_qin_monte.png)
+
+In **SaintGeo** there is the possibility to add the contributes of the confluences. To do this it is necessary to identify the river section where the confluence is located and insert the contributing discharge. The output is somthing like here:
+![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali.png)
+
+Where the profiles increase in corrispondence of the confluences, the influence of the incoming discharge is limited to downstream because we are working with a supercritical flow.
+
+**SaintGeo** can be used also to simulate non natural situations, where there are offtakes of water from the river (e.g. hydropower or irrigation use). Here are two different examples where the discharge taken form the river is equal and less than the flowing discharge.
+![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali_in_out10.png)
+![basic_profile](gsoqc2015imgs/a_profile_qin_monte_laterali_in_out25.png)
 
 
 
