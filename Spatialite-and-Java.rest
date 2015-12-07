@@ -35,3 +35,33 @@ To work with spatialite in java you will need to do a couple of steps before cod
 	</dependency>
 
 
+Now you are ready to start to develop!!
+
+Popup your favourite IDE and reference the libraries in it.
+
+Code Snippets
+================
+
+Open an existing database
+-----------------------------
+
+.. code:: java
+
+        // enabling dynamic extension loading
+        // absolutely required by SpatiaLite
+        SQLiteConfig config = new SQLiteConfig();
+        config.enableLoadExtension(true);
+        // create a database connection
+        conn = DriverManager.getConnection("jdbc:sqlite:" + dbPath, config.toProperties());
+        try (Statement stmt = conn.createStatement()) {
+            // set timeout to 30 sec.
+            stmt.setQueryTimeout(30);
+            // load SpatiaLite
+            stmt.execute("SELECT load_extension('mod_spatialite')");
+        }
+
+   
+
+Create a new database
+------------------------
+
