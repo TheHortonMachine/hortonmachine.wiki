@@ -65,3 +65,20 @@ Open an existing database
 Create a new database
 ------------------------
 
+To create a new database, you first need to run the same code you use to open an existing database. 
+
+This will create the sqlite database used as basis for the spatial db. The you need to initialize the spatial metadata like this:
+
+.. code:: java
+
+	String options = "";
+
+        conn.setAutoCommit(false);
+        String sql = "SELECT InitSpatialMetadata(" + options + ")";
+        try (Statement stmt = conn.createStatement()) {
+            stmt.execute(sql);
+        }
+        conn.setAutoCommit(true);
+
+
+
