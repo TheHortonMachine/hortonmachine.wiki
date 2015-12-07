@@ -39,7 +39,6 @@ Now you are ready to start to develop!!
 
 Popup your favourite IDE and reference the libraries in it.
 
-
 .. _functions: http://www.gaia-gis.it/gaia-sins/spatialite-sql-4.2.0.html
 
 Code Snippets
@@ -71,6 +70,23 @@ The code snippets below will make use of a couple of simple helper classes:
 
 It is also assumed that you will make use of the Java Topology Suite (JTS) library to handle geometries. If you are not, then most probably you should.
 
+
+Load the Xerial jdbc driver
+----------------------------------
+
+Before starting to query the database, the right jdbc drivers need to be loaded.
+
+This is done by including in the first part of your class a method that loads **org.sqlite.JDBC**:
+
+.. code:: java
+
+    static {
+        try {
+            Class.forName("org.sqlite.JDBC");
+        } catch (ClassNotFoundException e) {
+            e.printStackTrace();
+        }
+    }
 
 
 Open an existing database
