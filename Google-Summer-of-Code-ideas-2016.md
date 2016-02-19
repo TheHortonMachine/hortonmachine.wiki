@@ -1,5 +1,3 @@
-.. contents::
-
 
 ## Improving the model for Large Wood transportation during flooding events with LiDAR data and 1D hydraulic model  
 
@@ -21,7 +19,7 @@ This project is aimed to improve the performance of the Large Wood model in the 
 Andrea Antonello
 
 
-# JGrasstools  + a 2D model to be investigated during the project
+## JGrasstools  + a 2D model to be investigated during the project
 
 ### Projects involved
 
