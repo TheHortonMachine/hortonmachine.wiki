@@ -1,13 +1,13 @@
 .. contents::
 
 
-# Improving the model for Large Wood transportation during flooding events with LiDAR data and 1D hydraulic model  
+## Improving the model for Large Wood transportation during flooding events with LiDAR data and 1D hydraulic model  
 
-## Projects involved
+### Projects involved
 
 JGrasstools
 
-## Proposal
+### Proposal
 
 Integrate/connect the model for the evaluation of the availability of Large Wood and the propagation along the channels developed during the GSoC2014 with two models:
 
@@ -16,7 +16,7 @@ Integrate/connect the model for the evaluation of the availability of Large Wood
  
 This project is aimed to improve the performance of the Large Wood model in the calculation of the available volume of biomass for each section and in the evaluation of the clogging sections for propagation of the logs downstream.
 
-## Mentors
+### Mentors
 
 Andrea Antonello
 
