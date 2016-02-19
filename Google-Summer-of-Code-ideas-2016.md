@@ -6,6 +6,7 @@ Improving the model for Large Wood transportation during flooding events with Li
 
 Projects involved
 ~~~~~~~~~~~~~~~~~~~
+
 JGrasstools
 
 Proposal
@@ -20,6 +21,7 @@ This project is aimed to improve the performance of the Large Wood model in the 
 
 Mentors
 ~~~~~~~~~~~~~~~~~~~
+
 Andrea Antonello
 
 
@@ -28,6 +30,7 @@ JGrasstools  + a 2D model to be investigated during the project
 
 Projects involved
 ~~~~~~~~~~~~~~~~~~~
+
 JGrasstools
 
 Proposal
@@ -46,4 +49,5 @@ Main steps are:
 
 Mentors
 ~~~~~~~~~~~~~~~~~~~
+
 Andrea Antonello
