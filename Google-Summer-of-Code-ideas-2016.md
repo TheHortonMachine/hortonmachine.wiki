@@ -1,10 +1,6 @@
 .. contents::
 
-Tools for the preparation of input data for a 2D hydraulic model
-------------------------------------------------------------------
 
-Projects involved
-~~~~~~~~~~~~~~~~~~~
 
 Improving the model for Large Wood transportation during flooding events with LiDAR data and 1D hydraulic model  
 -------------------------
@@ -29,6 +25,7 @@ Andrea Antonello
 
 
 JGrasstools  + a 2D model to be investigated during the project
+-------------------------------
 
 Proposal
 ~~~~~~~~~~~~~~~~~~~
