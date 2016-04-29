@@ -15,7 +15,7 @@ With this model the user will be able to make an analysis of the hazard and risk
 
 ## Schedule
 
-{| class="wikitable"
+{|
 |-
 | Header text || Header text
 |-
