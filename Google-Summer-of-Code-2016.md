@@ -13,13 +13,15 @@ The simplified GIS model should consider:
 With this model the user will be able to make an analysis of the hazard and risk related to the transport of wood during flooding events on a complete river stream with known and commonly used/available GIS data, using directly a GIS for displaying input and outputs.
 
 
+
+
 ## Schedule
 
 
 | Header text | Header text |
 |-------|--------|
 | 23 May - 5 June | Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream.|
-| 13 June - 17 June | |
+| 5 June - 19 June | |
 
 
 
@@ -31,13 +33,23 @@ No reports yet.
 
 
 # Student's Biography
-
+I am an environmental engineer specialized in hydrology and hydraulic. I graduated some years ago but only 2 years ago I decided to go on with a PhD. During these two years of my PhD I approached Airborne Laser Scanning data to extract information about the vegetation using a so called single tree approach. I developed some tools to extract the position of the single trees, the height and the volume of the biomass directly from LiDAR data (DSM, CHM and point cloud) with an average precision greater than 70% for all the evaluated variables in different forest structures.
+My specific scientific background is in hydrology, and in particular in the development of distributed and semidistributed hydrological models. In the past I contributed to the development of the two main hydrological models of the JGrasstools library, Peakflow and NewAge together with several other geomorphological tools. 
 
 ### Computing experience
+The last two years I participated in the GsoC program with:
+* a model for the estimation of inundated areas and large wood recruitment and transportation during flooding events. The transportation of wood was developed only considering a user defined length of the logs and the width of the sections without a specific evaluation of the available vegetation (position and height) and without any link to the discharge flowing which are all important parameters to consider to evaluate the capacity of the water to carry the logs downstream and to evaluate the amount of biomass clogging the sections
+* a simple 1-D GIS based hydraulic model for evaluating the water depth and velocity inside the streams. The model requires as input the water discharge in the upstream section (calculated with an hydrological model), the geometry of the sections (derived from the DTM), and some hydraulics parameters valid in general for the river or specific for each section.
+JGrassTools is an environmental processing library which started as a hydro-geomorphological processing toolkit and is in development around 10 years now. It is supported by the Department of Environmental and Civil Engineering of the University of Trento (professor Rigon) and by the Department of Forestry of the Science and Technology of the Free University of Bolzano (professor Tonon).
+
 
 ### GIS experience as a user
+I am a power GIS user, actually I am trying to migrate all my stuff to use gvSIG, but I know also uDig, GRASS and QGIS.
+
 
 ### GIS programming
-
+In the last 10 years I actively contributed to the JGrassTools project with some scientific models in the field of hydrology, hydraulic and geomorphology. I also contributed to the development of a fully distributed hydrological model at the university department.
+I also contributed the design of some tools and functionalities of Geopaparazzi.
+Recently I approached the gvSIG community to start to understand how to give some contribute in the development of scientific tools.
 
 [[Category:Google Summer of Code|https://wiki.osgeo.org/wiki/Category:Google_Summer_of_Code]]
