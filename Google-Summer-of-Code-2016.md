@@ -15,15 +15,13 @@ With this model the user will be able to make an analysis of the hazard and risk
 
 ## Schedule
 
-{|
-|-
-| Header text || Header text
-|-
-| 23 May - 5 June || Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream.
-|-
-| 13 June - 17 June || 
 
-|}
+| Header text | Header text |
+|-------|--------|
+| 23 May - 5 June | Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream.|
+| 13 June - 17 June | |
+
+
 
 
 
