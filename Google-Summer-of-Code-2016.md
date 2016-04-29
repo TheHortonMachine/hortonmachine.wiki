@@ -42,4 +42,4 @@ No reports yet.
 ### GIS programming
 
 
-Category:Google Summer of Code [[https://wiki.osgeo.org/wiki/Category:Google_Summer_of_Code_]]
+Category:Google Summer of Code [[https://wiki.osgeo.org/wiki/Category:Google_Summer_of_Code]]
