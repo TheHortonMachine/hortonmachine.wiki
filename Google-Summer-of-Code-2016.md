@@ -1,7 +1,7 @@
-== Project ==
+# Project
 Development of a model for woody debris flooding hazard in gvSIG 
 
-== Details ==
+## Details
 In forested mountain landscapes wood can significantly increment the total flow volume during a flooding event. The presence of large wood on river sides has positive effects on hydrogeomorphological diversity of habitats and represents a source of organic nutrients in the water. Therefore a compromise should be reached in the management of vegetation (within river corridors and on connected unstable slopes) aiming to reduce flood hazard while preserving its function of large wood supply for river ecosystems.
 
 The idea of the project is to develop in gvSIG a model for the evaluation of the hazard derived from large wood transportation during flooding events. 
@@ -13,7 +13,7 @@ The simplified GIS model should consider:
 With this model the user will be able to make an analysis of the hazard and risk related to the transport of wood during flooding events on a complete river stream with known and commonly used/available GIS data, using directly a GIS for displaying input and outputs.
 
 
-== Schedule ==
+## Schedule
 
 {| class="wikitable"
 |-
@@ -27,18 +27,19 @@ With this model the user will be able to make an analysis of the hazard and risk
 |}
 
 
-== Reports ==
+# Reports
 
 No reports yet.
 
-== Student's Biography ==
+
+# Student's Biography
 
 
-=== Computing experience ===
+### Computing experience
 
-=== GIS experience as a user ===
+### GIS experience as a user
 
-=== GIS programming ===
+### GIS programming
 
 
 [[Category:Google Summer of Code]]
