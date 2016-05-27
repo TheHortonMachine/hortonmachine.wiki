@@ -20,8 +20,9 @@ With this model the user will be able to make an analysis of the hazard and risk
 
 | Header text | Header text |
 |-------|--------|
-| 23 May - 5 June | Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream.|
-| 5 June - 19 June | |
+| 23 May - 29 May | Identification of the main activities and possible issues. |
+| 29 May - 5 June | Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream. |
+| 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) |
 
 
 
@@ -29,7 +30,19 @@ With this model the user will be able to make an analysis of the hazard and risk
 
 # Reports
 
-No reports yet.
+## 29 May Weekly Report
+
+###What did you get done this week?
+I started this GSoC by setting up my development environment and involving my mentors and my PhD supervisors in the identification of the tools to develop in order to get some support from them specially regarding the scientific background of the code.
+The work can be divided into three main parts:
+1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with an approach SINGLE TREE
+2. evaluation of the hydraulic characteristics of the flow in the process of transportation of the logs downstream 
+
+###What do you plan on doing next week?
+
+
+###Are you blocked on anything?
+No known blocking issues. 
 
 
 # Student's Biography
