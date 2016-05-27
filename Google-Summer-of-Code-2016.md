@@ -33,16 +33,37 @@ With this model the user will be able to make an analysis of the hazard and risk
 ## 29 May Weekly Report
 
 ###What did you get done this week?
+
 I started this GSoC by setting up my development environment and involving my mentors and my PhD supervisors in the identification of the tools to develop in order to get some support from them specially regarding the scientific background of the code.
 The work can be divided into three main parts:
-1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with an approach SINGLE TREE
-2. evaluation of the hydraulic characteristics of the flow in the process of transportation of the logs downstream 
+
+1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with an approach SINGLE TREE: in this case I have to add as input to the submodel _LW09_AreaToNetpointAssociator_ a shapefile containing the position of the trees with in the attribute table the elevation. This input is an alternative to the actual inDSM and inStand which are used to evaluate the height and volume of biomass in each pixel connected to the stream network. The issues here are two:
+
+    * normally from an automatic extraction of the trees from LiDAR data only the position and height are available, so the problem is how to calculate the volume of the biomass without the diameter and the species? we are now discussing if adding as additional parameter in this case, also the parameter of a standard allometric function to relate the diameter and the volume to the height
+
+    * how can we define if the tree is connected to the network? in this case we have vectors while the connectivity index is a raster, so probably the best solution will be to rasterize the points in which there are the trees and proceeding with the already developed methodology
+
+2. evaluation of the hydraulic characteristics of the flow in the process of transportation of the logs downstream: we are looking for some bibliography to study regarding this issue
+
+3. integration of the tools in gvSIG via JGrassTools: I followed some webinars at the gvSIG festival about the new development and possibilities given by the gvSIG community, it looks like there are many interesting tools both for integrating the models and for visualizing the data and results
+
 
 ###What do you plan on doing next week?
 
+Next week I will:
+
+1. analyse in deep the problem of the allometric function and the connectivity index
+
+2. get some paper to read about the relation between hydraulics parameters (water height and velocity) and the capacity of the flow to transport the logs downstream, so I can start reading them during the week after when I will be at a summer school
+
 
 ###Are you blocked on anything?
+
 No known blocking issues. 
+
+
+
+
 
 
 # Student's Biography
