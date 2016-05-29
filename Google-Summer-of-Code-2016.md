@@ -21,7 +21,7 @@ With this model the user will be able to make an analysis of the hazard and risk
 | Header text | Header text |
 |-------|--------|
 | 23 May - 29 May | Identification of the main activities and possible issues. |
-| 29 May - 5 June | Research and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream. |
+| 29 May - 5 June | Research a generic allometric function and search and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream. |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) |
 
 
@@ -35,17 +35,25 @@ With this model the user will be able to make an analysis of the hazard and risk
 ###What did you get done this week?
 
 I started this GSoC by setting up my development environment and involving my mentors and my PhD supervisors in the identification of the tools to develop in order to get some support from them specially regarding the scientific background of the code.
+
+All the code I will develop during this GSoC will be submitted here:
+https://github.com/silviafranceschi/jgrasstools
+
 The work can be divided into three main parts:
 
-1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with an approach SINGLE TREE: in this case I have to add as input to the submodel _LW09_AreaToNetpointAssociator_ a shapefile containing the position of the trees with in the attribute table the elevation. This input is an alternative to the actual inDSM and inStand which are used to evaluate the height and volume of biomass in each pixel connected to the stream network. The issues here are two:
+1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with a SINGLE TREE approach, in general a shapefile containing the position of the trees with in the attribute table the elevation. To do this there are two possibilities:
+    * add as input to the submodel _LW09_AreaToNetpointAssociator_ this input as an alternative to the actual inDSM and inStand which are used to evaluate the height and volume of biomass in each pixel connected to the stream network
+    * create a new submodel dedicated to LiDAR input to be used in case this type of input is available.
 
-    * normally from an automatic extraction of the trees from LiDAR data only the position and height are available, so the problem is how to calculate the volume of the biomass without the diameter and the species? we are now discussing if adding as additional parameter in this case, also the parameter of a standard allometric function to relate the diameter and the volume to the height
+The issues for using this kind of data are two:
 
-    * how can we define if the tree is connected to the network? in this case we have vectors while the connectivity index is a raster, so probably the best solution will be to rasterize the points in which there are the trees and proceeding with the already developed methodology
+    * normally from an automatic extraction of the trees from LiDAR data only the position and height are available, so the problem is: _how to calculate the volume of the biomass without the diameter and the species?_ probably we have to add some additional parameters which are the parameters of a standard allometric function to relate the diameter and the volume to the height
+
+    * _how can we define if the tree is connected to the network?_ in this case we have vectors while the connectivity index is a raster, so probably the best solution will be to rasterize the points in which there are the trees and then proceed with the already developed methodology
 
 2. evaluation of the hydraulic characteristics of the flow in the process of transportation of the logs downstream: we are looking for some bibliography to study regarding this issue
 
-3. integration of the tools in gvSIG via JGrassTools: I followed some webinars at the gvSIG festival about the new development and possibilities given by the gvSIG community, it looks like there are many interesting tools both for integrating the models and for visualizing the data and results
+3. integration of the tools in gvSIG via JGrassTools: I followed some webinars at the gvSIG festival about the new development and possibilities given by the gvSIG community, it looks like there are many interesting tools specially for visualizing the data and results.
 
 
 ###What do you plan on doing next week?
