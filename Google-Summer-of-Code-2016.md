@@ -42,7 +42,6 @@ https://github.com/silviafranceschi/jgrasstools
 The work can be divided into three main parts:
 
 1. integration of the position and characteristics of the vegetation (height) in the inundable river corridors extracted from LiDAR data with a SINGLE TREE approach, in general a shapefile containing the position of the trees with in the attribute table the elevation. To do this there are two possibilities either add as input to the submodel _LW09_AreaToNetpointAssociator_ this input as an alternative to the actual inDSM and inStand which are used to evaluate the height and volume of biomass in each pixel connected to the stream network, or create a new submodel dedicated to LiDAR input to be used in case this type of input is available.
-
 The issues for using this kind of data are two:
 
     * normally from an automatic extraction of the trees from LiDAR data only the position and height are available, so the problem is: _how to calculate the volume of the biomass without the diameter and the species?_ probably we have to add some additional parameters which are the parameters of a standard allometric function to relate the diameter and the volume to the height
