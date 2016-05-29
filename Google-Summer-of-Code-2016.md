@@ -21,7 +21,7 @@ With this model the user will be able to make an analysis of the hazard and risk
 | Header text | Header text |
 |-------|--------|
 | 23 May - 29 May | Identification of the main activities and possible issues. |
-| 29 May - 5 June | Research a generic allometric function and search and study of the algorithms for evaluating the possibility for the flow to transport the logs downstream. |
+| 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) |
 
 
@@ -49,7 +49,7 @@ The issues for using this kind of data are two:
 
     * normally from an automatic extraction of the trees from LiDAR data only the position and height are available, so the problem is: _how to calculate the volume of the biomass without the diameter and the species?_ probably we have to add some additional parameters which are the parameters of a standard allometric function to relate the diameter and the volume to the height
 
-    * _how can we define if the tree is connected to the network?_ in this case we have vectors while the connectivity index is a raster, so probably the best solution will be to rasterize the points in which there are the trees and then proceed with the already developed methodology
+    * how can we define if the tree is connected to the network? in this case we have vectors while the connectivity index is a raster, so probably the best solution will be to rasterize the points in which there are the trees and then proceed with the already developed methodology
 
 2. evaluation of the hydraulic characteristics of the flow in the process of transportation of the logs downstream: we are looking for some bibliography to study regarding this issue
 
