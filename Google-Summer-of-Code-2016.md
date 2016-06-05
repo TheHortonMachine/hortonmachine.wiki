@@ -30,6 +30,52 @@ With this model the user will be able to make an analysis of the hazard and risk
 
 # Reports
 
+## 05 June Weekly Report
+
+###What did you get done this week?
+This week I started to research and analyse the literature about the allometric function and the hydraulics relations for the transport of logs in rivers.
+
+Considering a possible implementation of a generic allometric function, there are different approaches in literature based on two main equations:
+
+* height-diameter model
+* volume-biomass model.
+
+That should be similar to these if we decide to use linear relations:
+
+H_t = 1.3 + (DBH^2 / (a + b * DBH + c * DBH^2))
+
+and then
+
+VTOT = sum(a + b * DBH^2 * H + c)
+
+All the parameters should be personalized for each tree species or generalized for all the tree species present in the analysed area.
+
+Regarding the transport of logs, the main available models base on a 2D hydraulics model of the river flow while we decided to keep the model very simple and work with a 1D hydraulics model.
+Following Ruiz-Villanueva et al, 2014 (Large Wood in rivers and its influence on flood hazard) and Ruiz-Villanueva et al, 2015 (Avances en el análisis del material leñoso en ríos: incorporación, transporte e influencia en el riesgo por inundaciones), wood entrainment and incipient motion can be calculated from a balance of the forces acting on each single piece of wood:
+
+* the gravitational force acting on the log: effective weight of the log in a downstream direction
+* the frictional force in the opposite flow direction: equal to the normal force acting on the log multiplied by the coefficient of friction between the wood and the river bed
+* the drag force (acting in the flow direction): downstream drag exerted on the log by the water in motion.
+
+The movement of wood logs includes two possible transport regimes, floating/sliding and rolling, depending on wood density. When floating both translation and rotation are considered, when rolling only the rotation is considered.
+
+The model should consider also the interaction between the logs and the channel configuration (when a piece of wood reaches the bank it can be entrapped) and among the logs themselves (also if there are logs laying on the river bed).
+
+Additionally the presence of wood influence the hydrodynamics of the river, for this reason it is necessary to include in the flow model a drag force ad an additional term in the Saint Venant equations, similar to roughness.
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. participate to a summer school in Matera
+2. go on with literature overview
+
+
+###Are you blocked on anything?
+Less time to work on GSoC next week due to the summer school.
+
+
+
 ## 29 May Weekly Report
 
 ###What did you get done this week?
