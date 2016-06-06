@@ -6,7 +6,7 @@ student: Silvia Franceschi
 
 mentors: Andrea Antonello, Riccardo Rigon
 
-## Details
+## Description
 In forested mountain landscapes wood can significantly increment the total flow volume during a flooding event. The presence of large wood on river sides has positive effects on hydrogeomorphological diversity of habitats and represents a source of organic nutrients in the water. Therefore a compromise should be reached in the management of vegetation (within river corridors and on connected unstable slopes) aiming to reduce flood hazard while preserving its function of large wood supply for river ecosystems.
 
 The idea of the project is to develop in gvSIG a model for the evaluation of the hazard derived from large wood transportation during flooding events. 
