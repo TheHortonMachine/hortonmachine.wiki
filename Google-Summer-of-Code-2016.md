@@ -1,6 +1,10 @@
 # Project
 Development of a model for woody debris flooding hazard in gvSIG 
 
+## Persons
+student: Silvia Franceschi
+mentors: Andrea Antonello, Riccardo Rigon
+
 ## Details
 In forested mountain landscapes wood can significantly increment the total flow volume during a flooding event. The presence of large wood on river sides has positive effects on hydrogeomorphological diversity of habitats and represents a source of organic nutrients in the water. Therefore a compromise should be reached in the management of vegetation (within river corridors and on connected unstable slopes) aiming to reduce flood hazard while preserving its function of large wood supply for river ecosystems.
 
@@ -12,20 +16,21 @@ The simplified GIS model should consider:
 
 With this model the user will be able to make an analysis of the hazard and risk related to the transport of wood during flooding events on a complete river stream with known and commonly used/available GIS data, using directly a GIS for displaying input and outputs.
 
-
+## Repository
+You can find all the code here:
+https://github.com/silviafranceschi/jgrasstools
 
 
 ## Schedule
 
-
-| Header text | Header text |
-|-------|--------|
-| 23 May - 29 May | Identification of the main activities and possible issues. |
-| 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. |
+| Date | Programmed Activity | Percentage done |
+|-------|--------|---------|
+| 23 May - 29 May | Identification of the main activities and possible issues. | 100% |
+| 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. | 100% |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) |
 
-
-
+## Testing
+To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
 
 
 # Reports
@@ -81,9 +86,6 @@ Less time to work on GSoC next week due to the summer school.
 ###What did you get done this week?
 
 I started this GSoC by setting up my development environment and involving my mentors and my PhD supervisors in the identification of the tools to develop in order to get some support from them specially regarding the scientific background of the code.
-
-All the code I will develop during this GSoC will be submitted here:
-https://github.com/silviafranceschi/jgrasstools
 
 The work can be divided into three main parts:
 
