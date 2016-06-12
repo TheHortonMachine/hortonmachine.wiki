@@ -28,13 +28,31 @@ https://github.com/silviafranceschi/jgrasstools
 |-------|--------|---------|
 | 23 May - 29 May | Identification of the main activities and possible issues. | 100% |
 | 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. | 100% |
-| 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) |
+| 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) | 100% |
+| 13 May - 19 May | Define the algorithms to implement and study how to implement them. | 0% |
+
 
 ## Testing
 To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
 
 
 # Reports
+
+## 12 June Weekly Report
+
+###What did you get done this week?
+I participated to the summer school Spatial Ecology on Spatio-temporal data analyses using free and open source software (http://www.spatial-ecology.net/matera2016_1).
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. go on with literature overview
+2. meet my tutors at the university to better define the theory of the algorithms and contact my mentors to start to discuss how to implement all.
+
+###Are you blocked on anything?
+No known blocking issues. 
+
 
 ## 05 June Weekly Report
 
