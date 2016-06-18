@@ -29,7 +29,8 @@ https://github.com/silviafranceschi/jgrasstools
 | 23 May - 29 May | Identification of the main activities and possible issues. | 100% |
 | 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. | 100% |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) | 100% |
-| 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 0% |
+| 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 100% |
+| 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 0% |
 
 
 ## Testing
@@ -37,6 +38,38 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 
 # Reports
+
+## 19 June Weekly Report
+
+###What did you get done this week?
+
+1. Discussed with my tutors at the university how to connect the hydraulic parameters to the characteristics of the vegetation to solve for the process of propagation of logs downstream: I have some more literature to study: 
+
+    * Channel widening during extreme floods: how to integrate it within river corridor planning?
+
+    * Channel response to extreme floods: insights on controlling factors from six nountain rivers in northern Apennines, Italy
+
+    * Large wood recruitment and transport during large floods: a review.
+
+2. Started to integrate the new algorithms within the LW workflow:
+
+    * LW04_BankfullWidthAnalyzer: added to the output shapefile of river sections the parameters needed to prepare the sections for the 1D hydraulic model
+
+    * LW07_HydraulicParamsToSectionsAdder: added a new module in the workflow of LW tools in which to assign the hydraulic parameters to the river sections
+
+    * changed the name to the other LW tools and scaled them by one: LW08_NetworkBufferWidthCalculator - LW09_NetworBufferMergerHolesRemover - LW10_AreaToNetpointAssociator - LW10_AreaToNetpointAssociator
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. go on studying the literature
+2. go on with the development: integration of the hydraulic parameters in the LW model
+3. prepare some data for testing
+
+###Are you blocked on anything?
+No known blocking issues. 
+
 
 ## 12 June Weekly Report
 
