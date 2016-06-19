@@ -29,7 +29,7 @@ https://github.com/silviafranceschi/jgrasstools
 | 23 May - 29 May | Identification of the main activities and possible issues. | 100% |
 | 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. | 100% |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) | 100% |
-| 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 100% |
+| 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 80% |
 | 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 0% |
 
 
