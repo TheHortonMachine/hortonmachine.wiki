@@ -30,7 +30,8 @@ https://github.com/silviafranceschi/jgrasstools
 | 29 May - 5 June | Research a generic allometric function and search of an algorithms for transportation of the logs downstream. | 100% |
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) | 100% |
 | 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 80% |
-| 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 0% |
+| 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 100% |
+| 27 June - 03 July | Define the algorithms to implement and continue with the integration of the hydraulic model. | 0% |
 
 
 ## Testing
@@ -38,6 +39,25 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 
 # Reports
+
+## 26 June Weekly Report
+
+###What did you get done this week?
+
+1. went on studying the literature, in particular that related to the hydraulic transport of the logs downstream
+2. prepared some data for testing the hydraulic model, I still need to look for some other data for the vegetation extraction
+3. fixed some bugs in the code I developed last week found during the testing phase: I had some problem with the progressive distance attribute of the extracted river section for the 1D propagation model
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. go on studying the literature
+2. go on with the development: integration of the hydraulic parameters in the LW model
+
+###Are you blocked on anything?
+No known blocking issues. 
+
 
 ## 19 June Weekly Report
 
