@@ -31,14 +31,35 @@ https://github.com/silviafranceschi/jgrasstools
 | 6 June - 12 June | Participation to the Summer School of **Spatio-Temporal Data Analyses Using Free and Open Source Software** in Matera (Italy) | 100% |
 | 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 80% |
 | 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 100% |
-| 27 June - 03 July | Define the algorithms to implement and continue with the integration of the hydraulic model. | 0% |
-
+| 27 June - 03 July | Define the algorithms to implement and continue with the integration of the hydraulic model. | 100% |
+| 04 July - 10 July | Fix some not working things in the integration of the hydraulic model. | 0% |
+| 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 0% |
+| 18 July - 24 July | One week vacation... | 0% |
 
 ## Testing
 To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
 
 
 # Reports
+
+## 03 July Weekly Report
+
+###What did you get done this week?
+
+1. went on studying the literature
+2. went on with the development: integration of the hydraulic tools in the LW model
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. go on studying the literature
+2. fix some not working things in the integration of the hydraulic model
+3. start the integration of vegetation parameters
+
+###Are you blocked on anything?
+No known blocking issues. 
+
 
 ## 26 June Weekly Report
 
