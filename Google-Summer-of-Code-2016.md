@@ -32,7 +32,7 @@ https://github.com/silviafranceschi/jgrasstools
 | 13 June - 19 June | Define the algorithms to implement and study how to implement them. | 80% |
 | 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 100% |
 | 27 June - 03 July | Define the algorithms to implement and continue with the integration of the hydraulic model. | 100% |
-| 04 July - 10 July | Fix some not working things in the integration of the hydraulic model. | 0% |
+| 04 July - 10 July | Fix some not working things in the integration of the hydraulic model. | 100% |
 | 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 0% |
 | 18 July - 24 July | One week vacation... | 0% |
 
