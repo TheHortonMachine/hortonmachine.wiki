@@ -42,6 +42,30 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 # Reports
 
+## 09 July Weekly Report
+
+###What did you get done this week?
+
+1. went on studying the literature
+2. fixed and continued the development: 
+    * integration of the hydraulic 1D model and parameters:
+         - LW04_BankfullWidthAnalyzer: integrated the fields ID and progressive in the output layer of bankfull sections
+         - LW07_HydraulicParamsToSectionsAdder: new module that extracts the sections from the DTM with the same attributes as in LW04 when the bankfull sections are extracted from an available polygon of the bankfull area and for the given discharge adds the hydraulic parameters (width, water level, discharge, flow velocity) as attributes fields to the output shapefile of network points
+         - LW08_NetworkBufferWidthCalculator: inserted the check on the availability of the hydraulics parameters in the input shapefile of network points, if they are available the evaluation of the channel widening during flooding events is done using a power equation based on the estimated unit stream power as described in _Channel widening during extreme floods: how to integrate it within river corridor planning?_ _Comiti et al. 2016_
+    * integration of vegetation parameters
+        - LW10_SingleTree_AreaToNetpointAssociator: duplicated the module LW10 to be used in case data of single trees are available instead of only the DSM and forest stand
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. discuss some literature with my tutors at the university
+2. continue the development of the module LW10_SingleTree_AreaToNetpointAssociator: fix the formulas for the evaluation of the volume of vegetation and the effective length of the logs to be considered for the propagation downstream
+
+###Are you blocked on anything?
+No known blocking issues.
+
+
 ## 03 July Weekly Report
 
 ###What did you get done this week?
@@ -88,7 +112,7 @@ No known blocking issues.
 
     * Channel widening during extreme floods: how to integrate it within river corridor planning?
 
-    * Channel response to extreme floods: insights on controlling factors from six nountain rivers in northern Apennines, Italy
+    * Channel response to extreme floods: insights on controlling factors from six mountain rivers in northern Apennines, Italy
 
     * Large wood recruitment and transport during large floods: a review.
 
