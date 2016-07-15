@@ -33,7 +33,7 @@ https://github.com/silviafranceschi/jgrasstools
 | 20 June - 26 June | Prepare some data for testing and continue the integration of the hydraulic model. | 100% |
 | 27 June - 03 July | Define the algorithms to implement and continue with the integration of the hydraulic model. | 100% |
 | 04 July - 10 July | Fix some not working things in the integration of the hydraulic model. | 100% |
-| 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 0% |
+| 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 80% |
 | 18 July - 24 July | One week vacation... | 0% |
 
 ## Testing
@@ -41,6 +41,27 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 
 # Reports
+
+## 17 July Weekly Report
+
+###What did you get done this week?
+
+1. continued studying the literature behind the problem LW transportation during flooding events
+2. discussed some possibilities of development with my tutors at the university
+3. continued the development of the module LW10_SingleTree_AreaToNetpointAssociator: 
+    - fixed the formulas of the allometric functions for the evaluation of the diameter (DBH) and volume of vegetation starting from the height (H)
+    - added all the vegetation statistics as attribute to each point of the output netpoint shapefile: x-percentile (requested as input parameter) of DBH and height and total volume of the trees.
+
+
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. do vacation!
+
+###Are you blocked on anything?
+I will be on vacation next week.
 
 ## 09 July Weekly Report
 
