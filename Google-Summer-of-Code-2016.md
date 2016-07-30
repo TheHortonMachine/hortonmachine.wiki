@@ -35,12 +35,32 @@ https://github.com/silviafranceschi/jgrasstools
 | 04 July - 10 July | Fix some not working things in the integration of the hydraulic model. | 100% |
 | 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 80% |
 | 18 July - 24 July | One week vacation... | 0% |
+| 25 July - 31 July | Go on with the integration of the hydraulic parameters for the widening sections. | 80% |
 
 ## Testing
 To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
 
 
 # Reports
+
+## 31 July Weekly Report
+
+###What did you get done this week?
+
+1. added the calculation of the hydraulics parameters for the widening sections in OmsLW07_HydraulicParamsToSectionsAdder
+2. fixed a missing parameters in the previous modules where the hydraulic conditions are calculated: modified the structure of the input/output of the section extractor (RiverSectionsFromDtmExtractor) and of SaintGeo for handling an user defined constant value of the Gaukler and Strickler coefficient (Ks) on each section to read from the shapefile of the netPoints
+
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. fix a bug in the OmsLW04_BankfullWidthAnalyzer due to the introduction of the parameter Ks
+2. introduce the flexibility of the logs in the analysis of the height of the trees to define the possibility of each log to go downstream 
+
+###Are you blocked on anything?
+The bug in the module!
+
 
 ## 17 July Weekly Report
 
