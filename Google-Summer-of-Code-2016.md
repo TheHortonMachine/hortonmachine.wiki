@@ -55,7 +55,7 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 Next week I will:
 
-1. fix a bug in the OmsLW04_BankfullWidthAnalyzer due to the introduction of the parameter Ks
+1. fix a bug in OmsLW07_HydraulicParamsToSectionsAdder due to the introduction of the parameter Ks
 2. introduce the flexibility of the logs in the analysis of the height of the trees to define the possibility of each log to go downstream 
 
 ###Are you blocked on anything?
