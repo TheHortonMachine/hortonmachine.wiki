@@ -70,6 +70,9 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 An example of the input/output of the final model for the evaluation of woody debris hazard in gvSIG is reported in the following picture.
 I used the 3D of NWW integrated in gvSIG for the visualization.
 
+![gvSIG3Dvisual](gsoqc2016imgs/flooding.png)
+![gvSIG3Dvisual2](gsoqc2016imgs/flooding2.png)
+
 ###What do you plan on doing next week?
 
 Next week I will:
