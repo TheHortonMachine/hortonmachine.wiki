@@ -53,7 +53,7 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 3. introduced the check on the water depth for the propagation downstream in addition to the check on the width of the section
 	- added 3 additional parameters in input: 
 	    * ratioLogsLengthChannelWidthHillslope: ratio between the lenght of the logs and the maximum channel width for the vegetation coming from the hillslopes (vegetation characteristics of the current section)
-            * ratioLogsLengthChannelWidthChannel: ratio between the lenght of the logs and the maximum channel width for the vegetation coming from upstream (vegetation characteristics from upstream not blocked)
+	    * ratioLogsLengthChannelWidthChannel: ratio between the lenght of the logs and the maximum channel width for the vegetation coming from upstream (vegetation characteristics from upstream not blocked)
 	    * ratioLogsDiameterWaterDepth: ratio between the diameter of the logs and the water depth
 		lengthEff / channelWidth = k with k = 0.8-1.2
                 where k = ratioLogsLengthChannelWidthChannel for the logs coming from upstream and already in the stream 
