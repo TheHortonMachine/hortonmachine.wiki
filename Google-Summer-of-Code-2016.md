@@ -36,6 +36,8 @@ https://github.com/silviafranceschi/jgrasstools
 | 11 July - 17 July | Go on with the integration of both the hydraulic and vegetation parts. | 80% |
 | 18 July - 24 July | One week vacation... | 0% |
 | 25 July - 31 July | Go on with the integration of the hydraulic parameters for the widening sections. | 80% |
+| 01 August - 07 August | Finished the integration of the hydraulic parameters and vegetation characteristics. | 100% |
+| 08 August - 14 August | Documentation and fixing of minor issues. | - |
 
 ## Testing
 To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
