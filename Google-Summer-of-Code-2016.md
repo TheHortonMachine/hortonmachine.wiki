@@ -43,6 +43,46 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 # Reports
 
+## 07 August Weekly Report
+
+###What did you get done this week?
+
+1. fixed the bug in LW04		
+2. introduced the flexibility of the logs in OmsLW10_SingleTree_AreaToNetpointAssociator:
+    - the last part of the trees is usually thin and flexible so it doesn't contribute to the "blocking lenght" of each tree: I introduced an effective lenght derived from the extracted height of each tree and on two new parameters: diameter of flexion and taper (diameter decrease)
+3. introduced the check on the water depth for the propagation downstream in addition to the check on the width of the section
+	- added 3 additional parameters in input: 
+	    * ratioLogsLengthChannelWidthHillslope: ratio between the lenght of the logs and the maximum channel width for the vegetation coming from the hillslopes (vegetation characteristics of the current section)
+            * ratioLogsLengthChannelWidthChannel: ratio between the lenght of the logs and the maximum channel width for the vegetation coming from upstream (vegetation characteristics from upstream not blocked)
+	    * ratioLogsDiameterWaterDepth: ratio between the diameter of the logs and the water depth
+		lengthEff / channelWidth = k with k = 0.8-1.2
+                where k = ratioLogsLengthChannelWidthChannel for the logs coming from upstream and already in the stream 
+                k = ratioLogsLengthChannelWidthHillslope for the logs coming from local hillslopes
+		diameter / waterDepth = ratioLogsDiameterWaterDepth with k = 0.8-1.2
+	- read the max channel width, water depth and the vegetation parameters (lenght and diameter of the logs) from the attributes table of the input net_point layer
+	- checks are: 
+	    * if the calculated ratio between the lenght of the logs and the maximum channel width > ratioLogsLengthChannelWidth -> BLOCK
+		* if the calculated ratio between the diameter of the logs and the water depth > ratioLogsDiameterWaterDepth -> BLOCL
+	  if one of the two above conditions are verified the logs will be blocke in the current section and the propagation restarts with new logs in the next section.
+	  
+An example of the input/output of the final model for the evaluation of woody debris hazard in gvSIG is reported in the following picture.
+I used the 3D of NWW integrated in gvSIG for the visualization.
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. fix some minor issues in the code
+2. start with the documentation:
+    * fix the documentation in the code
+	* update the old documentation of the LWTools with the new parameters and modules developed during this summer.
+	
+
+###Are you blocked on anything?
+Nothing
+
+
+
 ## 31 July Weekly Report
 
 ###What did you get done this week?
