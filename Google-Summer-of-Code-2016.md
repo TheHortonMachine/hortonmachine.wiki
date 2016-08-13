@@ -60,7 +60,9 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 Next week I will:
 
 1. probably fix some minor issues in the code and in the documentation
-2. integrate the tools in the official JGTools repository to have a final built directly working in gvSIG.
+2. integrate the tools in the official JGTools repository to have a final built directly working in gvSIG
+3. submit the final evaluation
+4. write the final report as required by OSGEO.
 
 ###Are you blocked on anything?
 Nothing
