@@ -53,7 +53,7 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 1. fixed the documentation and some minor issues in the code to handle the possibility to use the LW models in case there are different data of vegetation (CHM+FSV or single trees)
 2. fixed the documentation in the code
-3. updated the old documentation of the LWTools with the new parameters and modules developed during this summer. The first draft of the LW Tutorial is available here [LWTutorial](gsoqc2016imgs/LW_tutorial_2016.pdf 'LW Tutorial pdf')
+3. updated the old documentation of the LWTools with the new parameters and modules developed during this summer. The first draft of the LW Tutorial is available here [LWTutorial](gsoqc2016imgs/LW_tutorial_2016.pdf 'LW Tutorial pdf').
 
 ###What do you plan on doing next week?
 
