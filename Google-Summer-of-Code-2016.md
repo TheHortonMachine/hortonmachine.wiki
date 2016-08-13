@@ -37,13 +37,36 @@ https://github.com/silviafranceschi/jgrasstools
 | 18 July - 24 July | One week vacation... | 0% |
 | 25 July - 31 July | Go on with the integration of the hydraulic parameters for the widening sections. | 80% |
 | 01 August - 07 August | Finished the integration of the hydraulic parameters and vegetation characteristics. | 100% |
-| 08 August - 14 August | Documentation and fixing of minor issues. | - |
+| 08 August - 14 August | Documentation and fixing of minor issues. | 100% |
+| 15 August - 21 August | Final build for gvSIG, finishing the documentation and probably fixing of minor issues. | - |
 
 ## Testing
 To test the code it is sufficient to compile the JGrassTools and run the algorithms through their internal GUI.
 
 
 # Reports
+
+
+## 14 August Weekly Report
+
+###What did you get done this week?
+
+1. fixed the documentation and some minor issues in the code to handle the possibility to use the LW models in case there are different data of vegetation (CHM+FSV or single trees)
+2. fixed the documentation in the code
+3. updated the old documentation of the LWTools with the new parameters and modules developed during this summer. The first draft of the LW Tutorial is available here:
+	
+![LWTutorial](gsoqc2016imgs/LW_tutorial_2016.pdf)
+
+###What do you plan on doing next week?
+
+Next week I will:
+
+1. probably fix some minor issues in the code and in the documentation
+2. integrate the tools in the official JGTools repository to have a final built directly working in gvSIG.
+
+###Are you blocked on anything?
+Nothing
+
 
 ## 07 August Weekly Report
 
