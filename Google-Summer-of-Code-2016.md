@@ -49,23 +49,25 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 ## 14 August Weekly Report
 
-###What did you get done this week?
+A link to my commits: https://github.com/silviafranceschi/jgrasstools/commits/master
 
-1. fixed the documentation and some minor issues in the code to handle the possibility to use the LW models in case there are different data of vegetation (CHM+FSV or single trees)
-2. fixed the documentation in the code
-3. updated the old documentation of the LWTools with the new parameters and modules developed during this summer. The first draft of the LW Tutorial is available here [LWTutorial](gsoqc2016imgs/LW_tutorial_2016.pdf 'LW Tutorial pdf').
+My project focused on the scientific improvement of the tools for the evaluation of Large Wood flooding in the JGrassTools library developed during the GSoC2014 and their porting in gvSIG. In particular I added two functionalities:
 
-###What do you plan on doing next week?
+- the evaluation of the hydraylics conditions in each sections calcuated using a simplified 1D model used to estimate the maximum widening of the sections (inundable river corridor) and to establish a second criteria for the propagation of the logs downstream based on the water depth and the diameter of the vegetation
+- the possibility to handle detailed vegetation data as vector layer of single trees with the height as attribute
 
-Next week I will:
+Before this improvements the tools for the evaluation of the hazard derived from the transportation of Large Wood during floods used a simplified approach in two aspects. Firs of all they didn't consider the hydraulic conditions of the flow in the sections for the evaluation of the maximum possibile widening. This means that the inundable area was calculated using an experimental power law based on the slope and on the original width of the section. The second aspect was that the tools derived the vegetation data from the raster maps of CHM (Canopy Height Model) and the FSV (Forest Stand Volume), without giving the possibility to use more detailed vegetation information previously derived from an analysis of LiDAR data with an approach single tree.
 
-1. probably fix some minor issues in the code and in the documentation
-2. integrate the tools in the official JGTools repository to have a final built directly working in gvSIG
-3. submit the final evaluation
-4. write the final report as required by OSGEO.
+With these last development the tools for Large Wood Flooding are more completed and stable and it is possible to use them practically for the evaluation of the hazard derived from the transportation of woods in the river during flooding events without too many simplifications. In addition, the integration of the JGrassToools in gvSIG gives the user the possibility to use a nice graphical interface, to select the input layers directly from the ones loaded in the active View and to directly visualize the output of each single module. Finally, in gvSIG it is possible to visualize the data and the results in 3D using NWW for a nice visualization to show to the administration and to the citizens.
 
-###Are you blocked on anything?
-Nothing
+With this model the user will be able to make an analysis of the hazard and risk related to the transport of wood during flooding events on a complete river stream with known and commonly used/available GIS data, using directly a GIS for displaying input and outputs.
+
+The LWTools will be soon (during the next weeks) integrated in the last version of the JGrassTools library and they will be available for the installation in gvSIG using the standard tool for adding new functionalities (Tools -> Add-ons manager). More details on the installation will be available in the JGrassTools wiki.
+
+A tutorial for using the LWTools is available here [LWTutorial](gsoqc2016imgs/LW_tutorial_2016.pdf 'LW Tutorial pdf').
+A slide summarizing the LWTools is available here [LWSlide](gsoqc2016imgs/LWTools_franceschi.pdf 'LW Slide pdf').
+
+
 
 
 ## 07 August Weekly Report
