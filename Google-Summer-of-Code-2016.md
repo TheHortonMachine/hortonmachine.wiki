@@ -49,7 +49,7 @@ To test the code it is sufficient to compile the JGrassTools and run the algorit
 
 ## 14 August Weekly Report
 
-A link to my commits: https://github.com/silviafranceschi/jgrasstools/commits/master
+A link to my commits: https://github.com/silviafranceschi/jgrasstools/commits/master?author=silviafranceschi
 
 My project focused on the scientific improvement of the tools for the evaluation of Large Wood flooding in the JGrassTools library developed during the GSoC2014 and their porting in gvSIG. In particular I added two functionalities:
 
