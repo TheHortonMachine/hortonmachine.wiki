@@ -79,3 +79,13 @@ Netbeans should by default be able to recognize the maven project structure, so 
 ## Maven quickstart
 
 To get started with maven you could visit the [maven quickstart guide](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
+
+
+## Integration in your own project
+
+You can use JGrasstools inside your code the plain java way as a library.
+
+To help you getting started, we created a small maven project with a couple of examples that make use of JGrasstools as a library.
+
+The examples lives in the [code repository](https://github.com/moovida/jgrasstools/tree/master/extras/examples/jgt-dev-example). Just check it out and modify it to your needs.
+
